@@ -6,6 +6,12 @@ Lấy danh sách KQLCNT mới bóc về
 
 ```
 $request = [
+    'apikey' => '...', // Khóa được cung cấp
+    'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
+    'action' => 'BusinessReg', // Tên API được list bên dưới
+    'module' => '',
+    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'last_id' => , //dạng số, nhỏ nhất là 1
 ];
 ```
