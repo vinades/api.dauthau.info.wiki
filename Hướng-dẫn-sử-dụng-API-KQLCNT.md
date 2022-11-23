@@ -6,18 +6,23 @@ Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trún
 
 ```
 $request = [
-    'mst' => '',
+    'apikey' => '...', // Khóa được cung cấp
+    'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
+    'action' => 'BusinessReg', // Tên API được list bên dưới
+    'module' => '',
+    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
+    'mst' => '0102775207',
     'page' => 1,
 ];
 ```
 
-* `mst`: MST của doanh nghiệp
+* `mst`: MST của 01 doanh nghiệp
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
 ```
-
 Array
 (
     [status] => success
