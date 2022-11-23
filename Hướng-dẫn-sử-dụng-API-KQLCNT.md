@@ -174,6 +174,7 @@ Array
 
 
 #### Các mã lỗi
-* `1001`: No data input - Không có dữ liệu đầu vào
-* `1003`: ..... - Lỗi SQL, gửi lỗi này cho kỹ thuật để xử lý
-* `1004`: No data api_business_reg - MST cần được kiểm tra tại API BusinessReg trước
+* `2001`: No data input - Không có dữ liệu đầu vào
+* `2002`: Error mst not regulations - Mã số thuế không đúng chuẩn
+* `2003`: Error mst not register - Người dùng chưa đăng ký mã số thuế
+* `2009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
