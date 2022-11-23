@@ -76,7 +76,7 @@ Array
 
 #### content (mảng dữ liệu cần quan tâm)
 
-```
+``` json
 {
     "status": "success",
     "code": "0000",
@@ -91,7 +91,8 @@ Array
             "bid_code": "20170101853",
             "investor": "Tạp chí Giáo dục",
             "title": "Mua phần mềm website của Tạp chí Giáo dục (Đăng tải trên báo đấu thầu số 03 ngày 05/01/2017)",
-            "bid_price": "250.000.000 VND",
+            "bid_price_number": 25000000,
+            "win_price_number": 24770000,
             "ctype": "",
             "type_bid": "",
             "cat": "Đấu thầu trực tiếp",
@@ -116,7 +117,8 @@ Array
             "bid_code": "20200955145",
             "investor": "Trường Đại học Khoa học Xã hội và Nhân văn",
             "title": "Xây dựng hệ thống Website của Trường Đại học Khoa học Xã hội và Nhân văn",
-            "bid_price": "332.000.000 VND",
+            "bid_price_number": 33200000,
+            "win_price_number": 31200000,
             "ctype": "",
             "type_bid": "Chào hàng cạnh tranh rút gọn",
             "cat": "Đấu thầu qua mạng",
@@ -141,7 +143,8 @@ Array
             "bid_code": "20211070313",
             "investor": "Viện kiểm sát nhân dân tỉnh Hà Nam",
             "title": "Nâng cấp trang tin điện tử Viện kiểm sát nhân dân tỉnh Hà Nam",
-            "bid_price": "60.000.000  VND",
+            "bid_price_number": 6000000,
+            "win_price_number": 6000000,
             "ctype": "",
             "type_bid": "Chỉ định thầu rút gọn",
             "cat": "Đấu thầu trực tiếp",
@@ -166,7 +169,8 @@ Array
             "bid_code": "20220788129",
             "investor": "Trường đại học Bách khoa Hà Nội",
             "title": "Nâng cấp cổng thông tin điện tử (website, giao diện và các module) cho Trường Đại học Bách khoa Hà Nội",
-            "bid_price": "298.000.000  VND",
+            "bid_price_number": 29800000,
+            "win_price_number": 28100000,
             "ctype": "",
             "type_bid": "Chỉ định thầu rút gọn",
             "cat": "Đấu thầu trực tiếp",
@@ -193,7 +197,8 @@ Array
 * `id`: ID của KQLCNT trên hệ thống dauthau.info
 * `bid_code`: mã TBMT của gói thầu
 * `title`: tên gói thầu
-* `bid_price`: giá trúng thầu
+* `bid_price_number`: giá gói thầu
+* `win_price_number`: giá trúng thầu
 * `ctype`: Loại hợp đồng
 * `type_bid`: Hình thức đấu thầu
 * `cat`: Hình thức dự thầu
