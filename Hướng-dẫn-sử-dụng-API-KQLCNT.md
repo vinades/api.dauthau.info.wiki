@@ -77,80 +77,117 @@ Array
 #### content (mảng dữ liệu cần quan tâm)
 
 ```
-Array
-(
-    [status] => success
-    [code] => 0000
-    [message] => 
-    [total_pages] => 1
-    [page_size] => 50
-    [current_page] => 1
-    [total_elements] => 3
-    [content] => Array
-        (
-            [803464] => Array
-                (
-                    [id] => 803464
-                    [bid_code] => 20211215197
-                    [investor] => Sở Giáo dục và Đào tạo tỉnh Bắc Kạn
-                    [title] => Gói thầu số 03: Thuê Hệ thống phần mềm quản lý chất lượng giáo dục tỉnh Bắc Kạn và các dịch vụ liên quan
-                    [bid_price] => 3.055.011.000 VND
-                    [ctype] => 
-                    [type_bid] => Đấu thầu rộng rãi
-                    [cat] => Đấu thầu qua mạng
-                    [date_approval] => 14:53 17/11/2022
-                    [number_document] => 
-                    [is_domestic] => Quốc tế
-                    [bidfieid] => 
-                    [decision_agency] => 
-                    [bidder_name] => TỔNG CÔNG TY DỊCH VỤ VIỄN THÔNG (Loại hình: Công ty TNHH)
-                    [is_new_msc] => 
-                    [arr_bidder] => Array
-                        (
-                            [0] => Array
-                                (
-                                    [no_business_licence] => 123456
-                                    [bidder_name] => TỔNG CÔNG TY DỊCH VỤ VIỄN THÔNG (Loại hình: Công ty TNHH)
-                                )
-
-                        )
-
-                    [result] => Có nhà thầu trúng thầu
-                    [total_goods] => 0
-                )
-
-            [846292] => Array
-                (
-                    [id] => 846292
-                    [bid_code] => IB2200000754
-                    [investor] => Bệnh viện 331
-                    [title] => Sửa chữa Ống nội soi dạ dày của bệnh viện 331
-                    [bid_price] => 99.455.600 VND
-                    [ctype] => Trọn gói
-                    [type_bid] => Chỉ định thầu rút gọn
-                    [cat] => Một giai đoạn một túi hồ sơ
-                    [date_approval] => 09:36 21/09/2022
-                    [number_document] => Số 364/QĐ-BV ngày 21/9/2022
-                    [is_domestic] => Trong nước
-                    [bidfieid] => Hàng hóa
-                    [decision_agency] => Bệnh viện 331
-                    [bidder_name] => CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI VÂN THÔNG
-                    [arr_bidder] => Array
-                        (
-                            [0] => Array
-                                (
-                                    [no_business_licence] => vn123456
-                                    [bidder_name] => CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI VÂN THÔNG
-                                )
-
-                        )
-
-                    [result] => Có nhà thầu trúng thầu
-                    [total_goods] => 2
-                )
-        )
-
-)
+{
+    "status": "success",
+    "code": "0000",
+    "message": "",
+    "total_pages": 1,
+    "page_size": 50,
+    "current_page": 1,
+    "total_elements": 4,
+    "content": {
+        "131938": {
+            "id": 131938,
+            "bid_code": "20170101853",
+            "investor": "Tạp chí Giáo dục",
+            "title": "Mua phần mềm website của Tạp chí Giáo dục (Đăng tải trên báo đấu thầu số 03 ngày 05/01/2017)",
+            "bid_price": "250.000.000 VND",
+            "ctype": "",
+            "type_bid": "",
+            "cat": "Đấu thầu trực tiếp",
+            "date_approval": "",
+            "finish_time": "2017-01-04T21:17:00-05:00",
+            "number_document": null,
+            "is_domestic": "Quốc tế",
+            "bidfieid": "",
+            "decision_agency": "",
+            "bidder_name": "Công ty CP Phát triển nguồn mở Việt Nam",
+            "arr_bidder": [
+                {
+                    "no_business_licence": "0104480086",
+                    "bidder_name": "Công ty CP Phát triển nguồn mở Việt Nam"
+                }
+            ],
+            "result": "Có nhà thầu trúng thầu",
+            "total_goods": 0
+        },
+        "559001": {
+            "id": 559001,
+            "bid_code": "20200955145",
+            "investor": "Trường Đại học Khoa học Xã hội và Nhân văn",
+            "title": "Xây dựng hệ thống Website của Trường Đại học Khoa học Xã hội và Nhân văn",
+            "bid_price": "332.000.000 VND",
+            "ctype": "",
+            "type_bid": "Chào hàng cạnh tranh rút gọn",
+            "cat": "Đấu thầu qua mạng",
+            "date_approval": "",
+            "finish_time": "2020-10-01T23:26:00-04:00",
+            "number_document": null,
+            "is_domestic": "Quốc tế",
+            "bidfieid": "",
+            "decision_agency": "",
+            "bidder_name": "Công ty Cổ phần phát triển nguồn mở Việt Nam",
+            "arr_bidder": [
+                {
+                    "no_business_licence": "0104480086",
+                    "bidder_name": "Công ty Cổ phần phát triển nguồn mở Việt Nam"
+                }
+            ],
+            "result": "Có nhà thầu trúng thầu",
+            "total_goods": 0
+        },
+        "769140": {
+            "id": 769140,
+            "bid_code": "20211070313",
+            "investor": "Viện kiểm sát nhân dân tỉnh Hà Nam",
+            "title": "Nâng cấp trang tin điện tử Viện kiểm sát nhân dân tỉnh Hà Nam",
+            "bid_price": "60.000.000  VND",
+            "ctype": "",
+            "type_bid": "Chỉ định thầu rút gọn",
+            "cat": "Đấu thầu trực tiếp",
+            "date_approval": "2021-10-17T13:00:00-04:00",
+            "finish_time": "2021-10-24T13:00:00-04:00",
+            "number_document": "",
+            "is_domestic": "Quốc tế",
+            "bidfieid": "",
+            "decision_agency": "",
+            "bidder_name": "Công ty cổ phần phát triển nguồn mở Việt Nam",
+            "arr_bidder": [
+                {
+                    "no_business_licence": "0104480086",
+                    "bidder_name": "Công ty cổ phần phát triển nguồn mở Việt Nam"
+                }
+            ],
+            "result": "Có nhà thầu trúng thầu",
+            "total_goods": 0
+        },
+        "968623": {
+            "id": 968623,
+            "bid_code": "20220788129",
+            "investor": "Trường đại học Bách khoa Hà Nội",
+            "title": "Nâng cấp cổng thông tin điện tử (website, giao diện và các module) cho Trường Đại học Bách khoa Hà Nội",
+            "bid_price": "298.000.000  VND",
+            "ctype": "",
+            "type_bid": "Chỉ định thầu rút gọn",
+            "cat": "Đấu thầu trực tiếp",
+            "date_approval": "2022-07-26T13:00:00-04:00",
+            "finish_time": "2022-07-26T13:00:00-04:00",
+            "number_document": "",
+            "is_domestic": "Quốc tế",
+            "bidfieid": "",
+            "decision_agency": "",
+            "bidder_name": "Công ty Cổ phần phát triển nguồn mở Việt Nam",
+            "arr_bidder": [
+                {
+                    "no_business_licence": "0104480086",
+                    "bidder_name": "Công ty Cổ phần phát triển nguồn mở Việt Nam"
+                }
+            ],
+            "result": "Có nhà thầu trúng thầu",
+            "total_goods": 0
+        }
+    }
+}
 ```
 
 * `id`: ID của KQLCNT trên hệ thống dauthau.info
@@ -160,7 +197,8 @@ Array
 * `ctype`: Loại hợp đồng
 * `type_bid`: Hình thức đấu thầu
 * `cat`: Hình thức dự thầu
-* `date_approval`: Thời điểm đăng tải, Theo chuẩn ISO 8601 date, ví dụ: 2004-02-12T15:19:21+00:00
+* `finish_time`: Thời điểm kết thúc, Theo chuẩn ISO 8601 date, ví dụ: 2004-02-12T15:19:21+00:00
+* `date_approval`: Thời điểm đăng tải, Theo chuẩn ISO 8601 date, ví dụ: 2004-02-12T15:19:21+00:00 (nếu không có giá trị này bằng rỗng)
 * `number_document`: Số quyết định phê duyệt
 * `is_domestic`: Trong nước/Quốc tế
 * `bidfieid`: Lĩnh vực
