@@ -160,7 +160,7 @@ Array
 * `ctype`: Loại hợp đồng
 * `type_bid`: Hình thức đấu thầu
 * `cat`: Hình thức dự thầu
-* `date_approval`: Thời điểm đăng tải
+* `date_approval`: Thời điểm đăng tải, Theo chuẩn ISO 8601 date, ví dụ: 2004-02-12T15:19:21+00:00
 * `number_document`: Số quyết định phê duyệt
 * `is_domestic`: Trong nước/Quốc tế
 * `bidfieid`: Lĩnh vực
