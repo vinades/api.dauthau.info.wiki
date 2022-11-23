@@ -12,7 +12,7 @@ $request = [
     'action' => 'BusinessReg', // Tên API được list bên dưới
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
-    'mst' => '',
+    'mst' => '0102775207,1702039666,1702103054,0102774258,1023057014,8563247859,0110188266',
 ];
 ```
 
