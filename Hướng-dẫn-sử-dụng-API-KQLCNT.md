@@ -221,3 +221,5 @@ Array
 * `2002`: Error mst not regulations - Mã số thuế không đúng chuẩn
 * `2003`: Error mst not register - Người dùng chưa đăng ký mã số thuế
 * `2009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
+
+#### Để lấy danh sách hàng hóa, nếu total_goods > 0 hãy gọi tiếp API ResultGoods để lấy chi tiết hàng hóa
