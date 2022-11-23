@@ -31,7 +31,7 @@ Array
 )
 ```
 
-#### content là mảng dữ liệu cần quan tâm
+#### content (mảng dữ liệu cần quan tâm)
 
 ```
 Array
