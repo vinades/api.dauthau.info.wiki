@@ -6,11 +6,11 @@ Lấy danh sách KQLCNT mới bóc về
 
 ```
 $request = [
-    'id' => , //dạng số, nhỏ nhất là 1
+    'last_id' => , //dạng số, nhỏ nhất là 1
 ];
 ```
 
-* `id`: ID cuối cùng mã đã lấy, Chỉ hiển thị 50 cái theo id_craws nhỏ nhất
+* `last_id`: ID cuối cùng mã đã lấy, Chỉ hiển thị 50 cái theo id_craws nhỏ nhất
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
