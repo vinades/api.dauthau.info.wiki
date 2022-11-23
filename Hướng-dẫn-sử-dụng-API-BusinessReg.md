@@ -20,39 +20,17 @@ $request = [
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
-```
-
-Array
-(
-    [status] => success
-    [code] => 0000
-    [message] => 
-    [content] => Array
-        (
-            [is_data] => 
-            [error_data] => 
-            [not_data] => 
-        )
-
-)
-```
-
-#### content (mảng dữ liệu cần quan tâm)
-
-```
-Array
-(
-    [status] => success
-    [code] => 0000
-    [message] => 
-    [content] => Array
-        (
-            [is_data] => 0102775207,1702039666,1702103054
-            [error_data] => 0102774258
-            [not_data] => 1023057014,8563247859
-        )
-
-)
+```json
+{
+    "status": "success",
+    "code": "0000",
+    "message": "",
+    "content": {
+        "is_data": "0102775207,1702039666,1702103054",
+        "error_data": "0102774258,1023057014,8563247859",
+        "not_data": "0110188266"
+    }
+}
 ```
 
 * `is_data`: danh sách MST có trên hệ thống, cách nhau bởi dấu phảy
