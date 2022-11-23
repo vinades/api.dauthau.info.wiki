@@ -209,7 +209,7 @@ Array
 * `bidfieid`: Lĩnh vực
 * `decision_agency`: Cơ quan phê duyệt
 * `result`: Kết quả lựa chọn nhà thầu dạng chữ
-* `total_goods` : Số hàng hoá của gói thầu
+* `total_goods` : Số hàng hoá của gói thầu. Để lấy danh sách hàng hóa, nếu total_goods > 0 hãy gọi tiếp API ResultGoods để lấy chi tiết hàng hóa
 * `bidder_name`: Tên doanh nghiệp trúng thầu (Có thể là liên danh)
 * `arr_bidder` : Danh sách nhà thầu trúng (có thể nhiều hơn 1):
 1. `no_business_licence` : MST của doanh nghiệp
@@ -221,5 +221,3 @@ Array
 * `2002`: Error mst not regulations - Mã số thuế không đúng chuẩn
 * `2003`: Error mst not register - Người dùng chưa đăng ký mã số thuế
 * `2009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
-
-#### Để lấy danh sách hàng hóa, nếu total_goods > 0 hãy gọi tiếp API ResultGoods để lấy chi tiết hàng hóa
