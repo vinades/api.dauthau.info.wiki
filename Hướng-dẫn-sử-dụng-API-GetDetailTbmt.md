@@ -9,7 +9,7 @@ $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
-    'action' => 'KQLCNT', // Tên API được list bên dưới
+    'action' => 'GetDetailTbmt', // Tên API được list bên dưới
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'id' => 1, //ID của TBMT bên DauThau.info
