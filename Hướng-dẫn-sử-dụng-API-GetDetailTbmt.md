@@ -1,0 +1,120 @@
+### Tác dụng
+
+Lấy các thông tin chi tiết của TBMT
+
+#### Tham số có thể truyền vào:
+
+```
+$request = [
+    'apikey' => '...', // Khóa được cung cấp
+    'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
+    'action' => 'KQLCNT', // Tên API được list bên dưới
+    'module' => '',
+    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
+    'id' => 1, //ID của TBMT bên DauThau.info
+];
+```
+
+* `id`: ID của TBMT bên DauThau.info
+
+### Dữ liệu trả về nếu API truy cập thành công
+
+```json
+{
+    "status": "success",
+    "code": "0000",
+    "message": "",
+    "content": {
+        "so_tbmt": "IB2200000492-02",
+        "ngay_dang_tai": "19:22 2022-10-20",
+        "linh_vuc_thong_bao": "",
+        "ten_du_an": "Các gói thầu trong giai đoạn thi công của công trình Nhà ga hành khách",
+        "goi_thau": "Gói thầu số 5.10: Thi công xây dựng và lắp đặt thiết bị công trình Nhà ga hành khách",
+        "ben_moi_thau": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
+        "khlcnt_code": "PL2200002087",
+        "notify_no": "BP2200107430",
+        "phan_loai": null,
+        "is_domestic": "Quốc tế",
+        "nguon_von": "Vốn hợp pháp của Tổng công ty Cảng hàng không Việt Nam - ACV",
+        "pham_vi": "Trong phạm vi điều chỉnh của Luật đấu thầu",
+        "phuong_thuc": "Một giai đoạn hai túi hồ sơ",
+        "phuong_thuc_hop_dong": "Trọn gói và Theo đơn giá cố định",
+        "thoi_gian_thuc_hien": "33 Tháng",
+        "hinh_thuc_lua_chon": "Đấu thầu rộng rãi",
+        "dia_diem": "Huyện Long Thành,Tỉnh Đồng Nai",
+        "time_ehsdt": "180 Ngày",
+        "phanmuc": "",
+        "hinh_thuc_nhan_hs": "Không qua mạng",
+        "thoi_gian_nhan_hsdt_tu": "19:22 2022-10-20",
+        "den_ngay": "09:30 2022-11-30",
+        "gia_ban": "120000000 ",
+        "dia_diem_nhan_hsdt": "Văn phòng Tổng công ty Cảng hàng không Việt Nam - CTCP: 58 Trường Sơn, Phường 2, Quận Tân Bình",
+        "thoi_diem_mo_thau": "10:00 2022-11-30",
+        "dia_diem_mo_thau": "Văn phòng Tổng công ty Cảng hàng không Việt Nam - CTCP: 58 Trường Sơn, Phường 2, Quận Tân Bình",
+        "gia_goi_thau": "35.233.712.322.150 VND",
+        "so_tien_chu_gia_goi": "Ba mươi lăm nghìn tỷ hai trăm ba mươi ba tỷ bảy trăm mười hai triệu ba trăm hai mươi hai nghìn một trăm năm mươi đồng chẵn",
+        "hinh_thuc_dam_bao": "Thư bảo lãnh hoặc đặt cọc bằng séc",
+        "so_tien_dam_bao": "354.000.000.000 VND",
+        "so_tien_bang_chu": "Ba trăm năm mươi bốn tỷ đồng chẵn",
+        "bang_du_lieu": "",
+        "html_phamvicungcap": "",
+        "dich_vu_lien_quan": "",
+        "tien_do_thuc_hien": "",
+        "tieu_chuan_danh_gia": "",
+        "nhan_su_chu_chot": "",
+        "hang_muc_xay_lap": "",
+        "thiet_bi_thi_cong": "",
+        "dieu_kien_hop_dong": ""
+    }
+}
+
+```
+#### content (mảng dữ liệu cần quan tâm)
+
+* `so_tbmt`: Mã TBMT
+* `ngay_dang_tai`: Thời điểm đăng tải
+* `linh_vuc_thong_bao`: Lĩnh vực thông báo
+* `ten_du_an`: Tên dự án
+* `goi_thau`: Tên gói thầu
+* `ben_moi_thau`: Tên bên mời thầu
+* `khlcnt_code`: Mã dự án
+* `notify_no`: Mã gói thầu
+* `phan_loai`: Phân loại
+* `is_domestic`: Trong nước/Quốc tế
+* `nguon_von`: Nguồn vốn
+* `pham_vi`: Phạm vi
+* `phuong_thuc`: Phương thức
+* `phuong_thuc_hop_dong`: Loại hợp đồng
+* `thoi_gian_thuc_hien`: Thực hiện trong
+* `hinh_thuc_lua_chon`: Hình thức LCNT
+* `dia_diem`: Thực hiện tại
+* `time_ehsdt`: Thời gian hiệu lực của E-HSDT
+* `phanmuc`: Lĩnh vực
+* `hinh_thuc_nhan_hs`: Hình thức Tham dự thầu
+* `thoi_gian_nhan_hsdt_tu`: Nhận HSDT từ
+* `den_ngay`: Kết thúc Nhận HSDT từ
+* `gia_ban`: Giá bán HSDT
+* `dia_diem_nhan_hsdt`: Địa điểm nhận hồ sơ
+* `thoi_diem_mo_thau`: Thời điểm mở thầu
+* `dia_diem_mo_thau`: Địa điểm mở thầu
+* `gia_goi_thau`: Giá gói thầu
+* `so_tien_chu_gia_goi`: Dự toán gói thầu (bằng chữ)
+* `hinh_thuc_dam_bao`: Hình thức đảm bảo
+* `so_tien_dam_bao`: Số tiền đảm bảo
+* `so_tien_bang_chu`: Số tiền đảm bảo bằng chữ
+* `bang_du_lieu`: Bảng dữ liệu
+* `html_phamvicungcap`: Phạm vi cung cấp
+* `dich_vu_lien_quan`: Dịch vụ liên quan
+* `tien_do_thuc_hien`: Tiến độ thực hiện
+* `tieu_chuan_danh_gia`: Tiêu chuẩn đánh giá
+* `nhan_su_chu_chot`: Nhân sự chủ chốt
+* `hang_muc_xay_lap`: Hạng mục xây lắp
+* `thiet_bi_thi_cong`: Thiết bị thi công
+* `dieu_kien_hop_dong`: Điều kiện hợp đồng
+
+
+#### Các mã lỗi
+* `5001`: No data input - Không có dữ liệu đầu vào
+* `5002`: No data - Không có dữ liệu trả về
+* `5009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
