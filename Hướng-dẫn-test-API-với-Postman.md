@@ -12,8 +12,8 @@
 
 ![image](https://user-images.githubusercontent.com/65168430/219311183-2bb4324d-362e-48fc-b31c-c885c8229f31.png)
 
-     - Tại ô đầu tiên: Chuyển **GET** -> **POST** và nhập đường dẫn http://tonnc.demo.nukeviet.vn/api.php vào ô bên cạnh
-     - Tại ô thứ hai: Chọn tab **Pre-request Script** và nhập đoạn code sau
+     - Tại ô đầu tiên: Chuyển GET -> POST và nhập đường dẫn http://tonnc.demo.nukeviet.vn/api.php vào ô bên cạnh
+     - Tại ô thứ hai: Chọn tab Pre-request Script và nhập đoạn code sau
      
 ```
 const moment = require('moment');
