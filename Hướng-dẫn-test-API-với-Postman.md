@@ -38,7 +38,7 @@ pm.globals.set("hashsecret", hashsecret)
 
     
 
-* **Bước 6**: Sau khi thiết lập thành công, click vào nút **Send **để tiến hành chạy thử. Xem kết quả tại ô bên dưới. Kết quả như bên dưới là đã gọi thành công.
+* **Bước 6**: Sau khi thiết lập thành công, click vào nút **Send** để tiến hành chạy thử. Xem kết quả tại ô bên dưới. Kết quả như bên dưới là đã gọi thành công.
 
 ![image](https://user-images.githubusercontent.com/65168430/219319737-cce6a658-e8b2-4903-bbae-4580c3cb512a.png)
 
