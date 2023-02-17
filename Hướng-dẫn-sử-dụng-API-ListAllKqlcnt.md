@@ -13,12 +13,14 @@ $request = [
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
-    'finish_time_from' => 1668329411, //Mặc định là thời điểm gọi
-    'finish_time_to' => 1676364611, //Mặc định là trước thời điểm gọi 24h
+    'finish_time_from' => '15/11/2021', //Nếu không điền thì mặc định là thời điểm gọi
+    'finish_time_to' => '17/11/2021', //Nếu không điền thì mặc định là trước thời điểm gọi 24h
 ];
 ```
 
-* `id`: ID của TBMT bên DauThau.info
+* `page`: Trang số mấy
+* `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng dd/mm/yy
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
