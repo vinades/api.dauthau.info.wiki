@@ -18,7 +18,7 @@ $request = [
 ];
 ```
 
-* `page`: Trang số mấy
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
 * `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng dd/mm/yy
 * `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng dd/mm/yy
 
