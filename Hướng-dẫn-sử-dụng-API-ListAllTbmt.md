@@ -19,11 +19,11 @@ $request = [
     'close_time_to' => 1673926088, //dạng số
 ];
 ```
-* `page`: page = 1 tức là lấy trang số 1 trong danh sách
-* `public_time_from`: Ngày đăng tải từ ...
-* `public_time_to`: Ngày đăng tải đến ...
-* `close_time_from`: Ngày đóng thầu từ ...
-* `close_time_to`: Ngày đóng thầu đến ...
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT)
+* `public_time_from`: Ngày đăng tải từ ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `public_time_to`: Ngày đăng tải đến ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `close_time_from`: Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `close_time_to`: Ngày đóng thầu đến ... Chú ý: viết đúng theo dạng dd/mm/yy
 
 ### Dữ liệu trả về nếu API truy cập thành công
 ```json
