@@ -128,6 +128,6 @@ $request = [
 4. bidder_name: tên nhà thầu
 
 #### Các mã lỗi
-* `7001`: No data input - Không có dữ liệu đầu vào
-* `7002`: No data - Không có dữ liệu trả về
-* `7009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
+* `1002`: No data!!! - Không có dữ liệu trả về
+* `1003`: No data input - Không có ID KQLCNT
+* `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
