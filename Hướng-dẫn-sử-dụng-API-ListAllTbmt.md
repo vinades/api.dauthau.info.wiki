@@ -13,17 +13,17 @@ $request = [
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
-    'public_time_from' => 1642390088, //dạng số (11 số)
-    'public_time_to' => 1673926088, //dạng số
-    'close_time_from' => 1642390088, //dạng số
-    'close_time_to' => 1673926088, //dạng số
-];
+    'public_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
+    'public_time_to' => '2021-04-23T15:25:28', //Mặc định là 23:59:59 Ngày hiện tại
+    'close_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
+    'close_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
+]; 
 ```
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT)
-* `public_time_from`: Ngày đăng tải từ ... Chú ý: viết đúng theo dạng dd/mm/yy
-* `public_time_to`: Ngày đăng tải đến ... Chú ý: viết đúng theo dạng dd/mm/yy
-* `close_time_from`: Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng dd/mm/yy
-* `close_time_to`: Ngày đóng thầu đến ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT) - Tối đa là 2000
+* `public_time_from`: Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601
+* `public_time_to`: Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601
+* `close_time_from`: Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601
+* `close_time_to`: Ngày đóng thầu đến ... Chú ý: viết đúng theo dạng iso 8601
 
 ### Dữ liệu trả về nếu API truy cập thành công
 ```json
@@ -31,26 +31,53 @@ $request = [
     "status": "success",
     "code": "0000",
     "message": "",
+    "total_pages": 1,
+    "page_size": 50,
+    "current_page": 1,
+    "total_elements": 4,
     "content": [
         {
-            "id": 659123,
-            "name": "Gói thầu số 3: Lập kế hoạch sử dụng đất năm 2023 huyện Tri Tôn, tỉnh An Giang",
-            "notify_no": "IB2200009312-00",
-            "bid_solicitor": "CÔNG TY TNHH ĐẦU TƯ GSL BÌNH AN",
-            "public_time": "16:41 2022-10-06",
-            "close_time": "17:00 2022-10-26"
+            "id": 840796,
+            "name": "Mua sắm hệ thống tim phổi nhân tạo (ECMO) năm 2021",
+            "notify_no": "20210374654-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "public_time": "2021-03-31T17:00:00",
+            "close_time": "2021-04-12T11:30:00"
         },
         {
-            "id": 980675,
-            "name": "Cung cấp văn phòng phẩm năm 2021-2022",
-            "notify_no": "20220142604-00",
+            "id": 841763,
+            "name": "Mua sắm vật tư dùng cho máy hấp nhiệt độ thấp năm 2021",
+            "notify_no": "20210405061-00",
             "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
-            "public_time": "16:14 2022-01-19",
-            "close_time": "09:00 2022-01-27"
+            "public_time": "2021-04-02T14:48:00",
+            "close_time": "2021-04-12T15:30:00"
+        },
+        {
+            "id": 841869,
+            "name": "Mua sắm Hóa chất xét nghiệm định danh, cấy máu, kháng sinh đồ và xét nghiệm đếm tế bào vi khuẩn năm 2021",
+            "notify_no": "20210405843-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "public_time": "2021-04-02T16:04:00",
+            "close_time": "2021-04-12T16:30:00"
+        },
+        {
+            "id": 841931,
+            "name": "Mua sắm vật tư kiểm soát nhiễm khuẩn bệnh viện và kiểm soát nhiễm khuẩn trong phẫu thuật năm 2021",
+            "notify_no": "20210406217-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "public_time": "2021-04-02T16:50:00",
+            "close_time": "2021-04-13T11:30:00"
         }
-    ]
+    ],
+    "is_pay": true
 }
 ```
+* `total_pages`: Tổng số trang
+* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
+* `current_page`: Trang hiện tại
+* `total_elements`: Tổng số dữ liệu
+* `is_pay`: Request có tính phí không
+
 #### content (mảng dữ liệu cần quan tâm)
 * `id`: ID TBMT tại DauThau.info
 * `name`: Tên TBMT
@@ -59,5 +86,6 @@ $request = [
 * `close_time`: Thời gian đóng thầu
 
 #### Các mã lỗi
-* `4001`: No data!! - Không có dữ liệu trả về
-* `4009`: Error, Contact Admin: Lỗi chưa xác định
+* `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2000
+* `1002`: No data!!! - Không có dữ liệu trả về
+* `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
