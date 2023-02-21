@@ -12,8 +12,8 @@ $request = [
     'action' => 'KQLCNT', // Tên API được list bên dưới
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
-    'mst' => '0102775207',
     'page' => 1,
+    'mst' => '0102775207'
 ];
 ```
 
@@ -21,60 +21,6 @@ $request = [
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
 
 ### Dữ liệu trả về nếu API truy cập thành công
-
-```
-Array
-(
-    [status] => success
-    [code] => 0000
-    [message] => 
-    [total_pages] => 1
-    [page_size] => 50
-    [current_page] => 1
-    [total_elements] => 3
-    [content] => Array
-        (
-            [0] => Array
-                (
-                    [id] => 
-                    [bid_code] =>
-                    [investor] =>
-                    [title] =>
-                    [bid_price] =>
-                    [ctype] =>
-                    [type_bid] =>
-                    [cat] =
-                    [date_approval] =>
-                    [number_document] =>
-                    [is_domestic] =>
-                    [bidfieid] =>
-                    [decision_agency] =>
-                    [bidder_name] =>
-                    [arr_bidder] => Array
-                        (
-                            [0] => Array
-                                (
-                                    [no_business_licence] =>
-                                    [bidder_name] =>
-                                )
-
-                        )
-
-                    [result] =>
-                    [total_goods] =>
-                )
-        )
-
-)
-
-```
-
-* `total_pages`: Tổng số trang
-* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
-* `current_page`: Trang hiện tại
-* `total_elements`: Tổng số dữ liệu
-
-#### content (mảng dữ liệu cần quan tâm)
 
 ``` json
 {
@@ -85,7 +31,8 @@ Array
     "page_size": 50,
     "current_page": 1,
     "total_elements": 4,
-    "content": {
+    "content": [
+        {
         "131938": {
             "id": 131938,
             "bid_code": "20170101853",
@@ -190,10 +137,15 @@ Array
             "result": "Có nhà thầu trúng thầu",
             "total_goods": 0
         }
-    }
+    }]
 }
 ```
-
+* `total_pages`: Tổng số trang
+* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
+* `current_page`: Trang hiện tại
+* `total_elements`: Tổng số dữ liệu
+* `is_pay`: Request có tính phí không
+#### content (mảng dữ liệu cần quan tâm)
 * `id`: ID của KQLCNT trên hệ thống dauthau.info
 * `bid_code`: mã TBMT của gói thầu
 * `title`: tên gói thầu
@@ -217,7 +169,8 @@ Array
 
 
 #### Các mã lỗi
-* `2001`: No data input - Không có dữ liệu đầu vào
-* `2002`: Error mst not regulations - Mã số thuế không đúng chuẩn
-* `2003`: Error mst not register - Người dùng chưa đăng ký mã số thuế
-* `2009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
+* `1002`: No data!!! - Không có dữ liệu trả về
+* `1003`: No data input - Không có dữ liệu đầu vào
+* `1004`: Error mst not regulations: Mã số thuế không đúng định dạng
+* `1005`: Error mst not register: chưa đăng ký MST
+* `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
