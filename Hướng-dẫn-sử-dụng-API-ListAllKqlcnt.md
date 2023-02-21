@@ -18,7 +18,7 @@ $request = [
 ];
 ```
 
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT) - Tối đa là 2000
 * `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601
 * `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601
 
@@ -111,6 +111,6 @@ $request = [
 * `finish_time`: Thời điểm kết thúc gói thầu
 
 #### Các mã lỗi
-* `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2.000
+* `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2000
 * `1002`: No data!!! - Không có dữ liệu trả về
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
