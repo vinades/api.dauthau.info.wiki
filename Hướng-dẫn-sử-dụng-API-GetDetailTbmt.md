@@ -115,6 +115,6 @@ $request = [
 
 
 #### Các mã lỗi
-* `5001`: No data input - Không có dữ liệu đầu vào
-* `5002`: No data - Không có dữ liệu trả về
-* `5009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
+* `1002`: No data!!! - Không có dữ liệu trả về
+* `1003`: No data input - Không có MST hoặc ID KQLCNT
+* `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
