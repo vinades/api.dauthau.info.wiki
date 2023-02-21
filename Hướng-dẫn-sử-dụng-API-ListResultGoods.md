@@ -9,7 +9,7 @@ $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
-    'action' => 'ListResultGoods', // Tên API được list bên dưới
+    'action' => 'ListResultGoods', // Tên API
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'mst' => '0101216710',
