@@ -13,8 +13,8 @@ $request = [
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
-    'finish_time_from' => '2021-03-31T09:32:00',
-    'finish_time_to' => '2021-04-23T15:25:28'
+    'finish_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
+    'finish_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
 ];
 ```
 
