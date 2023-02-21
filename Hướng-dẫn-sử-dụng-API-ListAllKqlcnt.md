@@ -13,14 +13,14 @@ $request = [
     'module' => '',
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
-    'finish_time_from' => '15/11/2021', //Nếu không điền thì mặc định là thời điểm gọi
-    'finish_time_to' => '17/11/2021', //Nếu không điền thì mặc định là trước thời điểm gọi 24h
+    'finish_time_from' => '2021-03-31T09:32:00',
+    'finish_time_to' => '2021-04-23T15:25:28'
 ];
 ```
 
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
-* `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng dd/mm/yy
-* `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng dd/mm/yy
+* `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601
+* `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
@@ -29,39 +29,79 @@ $request = [
     "status": "success",
     "code": "0000",
     "message": "",
+    "total_pages": 1,
+    "page_size": 50,
+    "current_page": 1,
+    "total_elements": 8,
     "content": [
         {
-            "id": 1071462,
-            "name": "Thi công xây dựng hạng mục di dời điện",
-            "notify_no": "20221102454-00",
-            "bid_solicitor": "Ban Quản lý dự án Nâng cấp đô thị thành phố Cà Mau",
-            "finish_time": "00:00 2022-11-30"
+            "id": 647903,
+            "name": "Gói thầu: Dịch vụ vệ sinh ngoại cảnh - Chăm sóc cây xanh bệnh viện năm 2021-2022",
+            "notify_no": "20210331751-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-03-31T09:32:00"
         },
         {
-            "id": 1109827,
-            "name": "Thi công xây dựng",
-            "notify_no": "IB2200020470-00",
-            "bid_solicitor": "Ủy ban nhân dân huyện Tân Phú Đông  ",
-            "finish_time": "15:58 2022-12-30"
+            "id": 649680,
+            "name": "Mua sắm vật tư y tế nhựa dùng trong lấy mẫu năm 2020-2021",
+            "notify_no": "20210233385-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-03-31T13:50:00"
         },
         {
-            "id": 1109828,
-            "name": "In ấn mẫu biểu nghiệp vụ; sổ tay nghiệp vụ văn thư, bảo mật, lưu trữ",
-            "notify_no": "IB2200029092-01",
-            "bid_solicitor": "Văn phòng Bộ Quốc phòng",
-            "finish_time": "15:51 2022-11-14"
+            "id": 656367,
+            "name": "Gói thầu thuốc biệt dược gốc hoặc tương đương điều trị",
+            "notify_no": "20210458031-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-23T15:25:28"
         },
         {
-            "id": 1119873,
-            "name": "Gói thầu số 01: Thi công xây dựng + lắp đặt thiết bị",
-            "notify_no": "IB2300000333-01",
-            "bid_solicitor": "Ban Quản lý dự án đầu tư xây dựng huyện Chiêm Hóa, tỉnh Tuyên Quang",
-            "finish_time": "14:21 2023-02-02"
+            "id": 656532,
+            "name": "Gói thầu thuốc Generic",
+            "notify_no": "20210458488-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-23T00:00:00"
+        },
+        {
+            "id": 657701,
+            "name": "Mua sắm phụ kiện sửa chữa, thay thế bóng phát tia cho hệ thống chụp cắt lớp CT Somatom Emotion Duo của Bệnh viện Phạm Ngọc Thạch",
+            "notify_no": "20210323809-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-16T10:25:00"
+        },
+        {
+            "id": 661487,
+            "name": "Cải tạo sửa chữa Phòng chụp X-quang Khoa Chẩn đoán Hình ảnh",
+            "notify_no": "20210328927-01",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-16T10:33:00"
+        },
+        {
+            "id": 666565,
+            "name": "Mua thiết bị San, San Switch cho Bệnh viện năm 2020",
+            "notify_no": "20210101160-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-15T09:08:00"
+        },
+        {
+            "id": 682059,
+            "name": "Mua sắm vật tư dùng cho máy hấp nhiệt độ thấp năm 2021",
+            "notify_no": "20210405061-00",
+            "bid_solicitor": "Bệnh viện Phạm Ngọc Thạch",
+            "finish_time": "2021-04-12T15:30:00"
         }
-    ]
+    ],
+    "is_pay": true
 }
 
 ```
+
+* `total_pages`: Tổng số trang
+* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
+* `current_page`: Trang hiện tại
+* `total_elements`: Tổng số dữ liệu
+* `is_pay`: Request có tính phí không
+
 #### content (mảng dữ liệu cần quan tâm)
 
 * `id`: ID KQLCNT bên DauThau.info
@@ -71,5 +111,6 @@ $request = [
 * `finish_time`: Thời điểm kết thúc gói thầu
 
 #### Các mã lỗi
-* `6002`: No data - Không có dữ liệu trả về
-* `6009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
+* `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2.000
+* `1001`: No data!!! - Không có dữ liệu trả về
+* `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
