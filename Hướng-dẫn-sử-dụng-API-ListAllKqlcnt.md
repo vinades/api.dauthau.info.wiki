@@ -112,5 +112,5 @@ $request = [
 
 #### Các mã lỗi
 * `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2.000
-* `1001`: No data!!! - Không có dữ liệu trả về
+* `1002`: No data!!! - Không có dữ liệu trả về
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
