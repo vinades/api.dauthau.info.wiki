@@ -28,15 +28,15 @@ pm.globals.set("hashsecret", hashsecret)
 * **Bước 5**: Chuyển sang tab **Body**, chọn ô **x-www-form-urlencoded** và điền các thông tin như bên dưới
 
 ![image](https://user-images.githubusercontent.com/65168430/219316480-f2e7bb8a-e474-4735-ae30-89ea604a43c2.png)
+|Parameter|Description|
+|:-------|:-------|
+|apikey|Điền khoá truy cập API|
+|timestamp|Thời gian hiện tại (Giá trị này giữ nguyên)|
+|action|Tên API, ở đây là API có tên là TestAPI|
+|language|Ngôn ngữ, mặc định là vi|
+|module|Để rỗng|
+|hashsecret|Mã hoá Mã bí mật của API (Giá trị này giữ nguyên)|
 
-     - apikey: Điền khoá truy cập API
-     - timestamp: Thời gian hiện tại (Giá trị này giữ nguyên)
-     - action: Tên API, ở đây là API có tên là TestAPI
-     - language: Ngôn ngữ, mặc định là vi
-     - module: Để rỗng
-     - hashsecret: Mã hoá Mã bí mật của API (Giá trị này giữ nguyên)
-
-    
 
 * **Bước 6**: Sau khi thiết lập thành công, click vào nút **Send** để tiến hành chạy thử. Xem kết quả tại ô bên dưới. Kết quả như bên dưới là đã gọi thành công.
 
