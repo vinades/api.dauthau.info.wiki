@@ -1,4 +1,4 @@
-**Lưu ý: Ở bài viết này hướng dẫn test trên web server Xampp.**
+**Lưu ý: Ở bài viết này hướng dẫn test API GetDetailTbmt trên web server Xampp, các API khác làm tương tự**
 
 Bước 1: Tạo file đặt tên là test.php trong thư mục httdocs.
 
