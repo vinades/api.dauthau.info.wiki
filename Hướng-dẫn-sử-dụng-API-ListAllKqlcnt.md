@@ -1,6 +1,6 @@
 ### Tác dụng
 
-Lấy các thông tin danh sách TBMT
+Lấy các thông tin danh sách KQLCNT
 
 #### Tham số có thể truyền vào:
 
