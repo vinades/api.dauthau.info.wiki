@@ -7,9 +7,9 @@ Bước 2: Trong file test.php, điền nội dung mã code như sau:
 ```php
 <?php
 
-//Khoá truy cập
+//Khoá truy cập (Thay đổi theo mã mà quý khách lấy tại https://api.dauthau.asia/api.php)
 $apikey = 'g9UH6wfD0rX4E1G050IYB93E07gExxx';
-//Mã bí mật
+//Mã bí mật (Thay đổi theo mã mà quý khách lấy tại https://api.dauthau.asia/api.php)
 $apisecret = 'p58D8ln262pVT18w9bZEL3RtC6jaxxx';
 //Đường dẫn (giá trị này giữ nguyên)
 $apiurl = 'https://api.dauthau.asia/api.php';
