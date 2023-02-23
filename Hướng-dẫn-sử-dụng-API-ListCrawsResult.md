@@ -4,6 +4,16 @@ Lấy danh sách KQLCNT mới bóc về
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "ListCrawsResult"|Required||
+|last_id|int|ID cuối cùng mã đã lấy, Chỉ hiển thị 50 cái theo id_craws nhỏ nhất|Required||
+
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
