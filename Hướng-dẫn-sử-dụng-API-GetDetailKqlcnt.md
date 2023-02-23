@@ -10,7 +10,7 @@ Lấy các thông tin chi tiết của Kqlcnt
 |apikey|string|Khóa truy cập|Required||
 |apisecret|string|Mã bí mật truy cập|Required||
 |action|string| "GetDetailKqlcnt"|Required||
-|public_time_from|int|ID của KQLCNT bên DauThau.info|Required||
+|id|int|ID của KQLCNT bên DauThau.info|Required||
 
 
 Ví dụ viết bằng PHP:
