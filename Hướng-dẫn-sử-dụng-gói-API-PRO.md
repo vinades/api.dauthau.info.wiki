@@ -47,3 +47,9 @@ Sau khi đọc tài liệu này, bạn có khả năng:
 ![10](https://user-images.githubusercontent.com/65168430/219323528-749b91d4-bf72-41df-8a94-3e2999c8cfaf.png)
 
 Như vậy, quý khách hàng đã nắm được cách sử dụng các tính năng cơ bản của hệ thống.​
+
+# Danh sách các API của gói API-PRO
+|STT|Tên API|Mô tả|Hoàn thành|
+|:-------|:-------|:-----|:-----|
+|1|[ListAllTbmt](/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-API-ListAllTbmt)|Lấy Danh sách các Loại học liệu|23/02/2023|
+
