@@ -9,8 +9,8 @@ Lấy danh sách TBMT
 |:-------|:-------|:-----|:-----|:-----|
 |apikey|string|Khóa truy cập|Required||
 |apisecret|string|Mã bí mật truy cập|Required||
-|module|string| ""|Required||
 |action|string| "ListAllTbmt"|Required||
+|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 |close_time_from|string|Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
