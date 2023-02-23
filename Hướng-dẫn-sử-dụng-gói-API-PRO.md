@@ -48,6 +48,11 @@ Sau khi đọc tài liệu này, bạn có khả năng:
 
 Như vậy, quý khách hàng đã nắm được cách sử dụng các tính năng cơ bản của hệ thống.​
 
+# Hướng dẫn test API
+Quý khách có thể tham khảo 2 cách sau:
+* [Hướng dẫn test API với Postman](/vinades/api.dauthau.info/wiki/Hướng-dẫn-test-API-với-Postman)
+* [Hướng dẫn test API bằng PHP](/vinades/api.dauthau.info/wiki/Hướng-dẫn-test-API-bằng-PHP)
+
 # Danh sách các API của gói API-PRO
 |STT|Tên API|Mô tả|Hoàn thành|
 |:-------|:-------|:-----|:-----|
