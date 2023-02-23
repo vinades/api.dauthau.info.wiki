@@ -4,6 +4,17 @@ Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trún
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "GetDetailKqlcnt"|Required||
+|page|int|Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)|Optional|1|
+|mst|string|MST của 01 doanh nghiệp|Required||
+
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
