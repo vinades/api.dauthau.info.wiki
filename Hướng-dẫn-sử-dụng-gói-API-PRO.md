@@ -5,7 +5,7 @@ Sau khi đọc tài liệu này, bạn có khả năng:
 
 Đường dẫn chính thức: [https://api.dauthau.asia/login/](https://api.dauthau.asia/login/)
 
-![1](https://user-images.githubusercontent.com/65168430/219321332-c6cfde79-cc36-4174-b666-0b2bc6f0dd48.png)
+![image](https://user-images.githubusercontent.com/65168430/220839953-fa9aa495-b6f9-4fd3-a81d-cd2c240742fb.png)
  
 ## Đăng nhập vào hệ thống
 * Khi bạn thấy màn hình đăng nhập của hệ thống, bạn hãy nhập **Tên đăng nhập (username)** vào ô **Bí danh**, nhập **Mật khẩu (password)** và ô **Mật khẩu** và bấm **Đăng nhập**.
@@ -22,7 +22,7 @@ Sau khi đọc tài liệu này, bạn có khả năng:
    - **Các API-role công cộng**: Là các API-role mà nhà phát triển mở miễn phí cho mọi người cùng sử dụng.
    - **Các API-role được chỉ định**: Là API-role mà bạn đã được cấp sau khi đăng ký gói API-PRO.
 * Tiếp theo, khi bấm vào Các API-role được chỉ định, hệ thống sẽ hiển thị danh sách API-role như hình bên dưới.
-![4](https://user-images.githubusercontent.com/65168430/219322424-720f3459-357b-41df-a689-7bd6b7390654.png)
+![image](https://user-images.githubusercontent.com/65168430/220840103-285abd55-de05-4696-8a9a-f1d67c638180.png)
 
 * Trong đó:
    - **Danh sách các API-role**: Tên API-role
