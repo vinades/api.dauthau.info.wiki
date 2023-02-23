@@ -9,7 +9,7 @@ Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trún
 |:-------|:-------|:-----|:-----|:-----|
 |apikey|string|Khóa truy cập|Required||
 |apisecret|string|Mã bí mật truy cập|Required||
-|action|string| "GetDetailKqlcnt"|Required||
+|action|string| "ListKQLCNT"|Required||
 |page|int|Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)|Optional|1|
 |mst|string|MST của 01 doanh nghiệp|Required||
 
