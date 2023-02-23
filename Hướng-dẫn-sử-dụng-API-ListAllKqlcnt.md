@@ -4,14 +4,29 @@ Lấy các thông tin danh sách KQLCNT
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "ListAllKqlcnt"|Required||
+|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT) - Tối đa là 2000 |Optional|1|
+|finish_time_from|string|Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
+|finish_time_to|string| Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
+
+- Tìm hiểu về dạng iso 8601 tại đây: [ISO_8601](https://vi.wikipedia.org/wiki/ISO_8601)
+- Hệ thống chấp nhận 1 số kiểu viết ngày giờ như sau:
+   - 2023-02-16T06:05:40+07:00
+   - 2023-02-16T06:05:40
+   - 2023-02-16
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'ListAllKqlcnt', // Tên API được list bên dưới
-    'module' => '',
-    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
     'finish_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
     'finish_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
