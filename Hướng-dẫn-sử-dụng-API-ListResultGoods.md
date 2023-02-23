@@ -4,6 +4,17 @@ Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "ListResultGoods"|Required||
+|mst|string| Mã số thuế của nhà thầu|Required||
+|id|int|ID của KQLCNT bên DauThau.info|Required||
+
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
