@@ -1,6 +1,6 @@
 **Lưu ý: Ở bài viết này hướng dẫn test API GetDetailTbmt trên web server Xampp, các API khác làm tương tự**
 
-Bước 1: Tạo file đặt tên là test.php trong thư mục httdocs.
+Bước 1: Tạo file đặt tên là test.php trong thư mục \xampp\htdocs\
 
 Bước 2: Trong file test.php, điền nội dung mã code như sau:
 
@@ -54,6 +54,10 @@ print_r($responsive );
 echo "<pre>";
 die();
 ```
+
+Bước 3: Mở cmd trỏ về thư mục httdocs, gõ `php test.api` có dạng như sau và bấm Enter
+
+![image](https://user-images.githubusercontent.com/65168430/220859831-31f3f5c1-58e2-4f37-aadc-7f5ff35646c1.png)
 
 Nếu dữ liệu trả về dạng sau là đã kết nối và lấy dữ liệu thành công
 
