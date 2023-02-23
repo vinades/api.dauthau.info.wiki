@@ -1,6 +1,6 @@
 ### Tác dụng
 
-Lấy các thông tin chi tiết của TBMT
+Lấy các thông tin danh sách TBMT
 
 #### Tham số có thể truyền vào:
 
