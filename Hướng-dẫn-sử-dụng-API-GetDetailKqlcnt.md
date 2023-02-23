@@ -4,14 +4,22 @@ Lấy các thông tin chi tiết của Kqlcnt
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "GetDetailKqlcnt"|Required||
+|public_time_from|int|ID của KQLCNT bên DauThau.info|Required||
+
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'GetDetailKqlcnt', // Tên API được list bên dưới
-    'module' => '',
-    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'id' => 1, //ID của KQLCNT bên DauThau.info
 ];
 ```
