@@ -4,6 +4,19 @@ Lấy danh sách TBMT
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|
+|:-------|:-------|:-----|:-----|
+|apikey|string|Khóa truy cập|Required|
+|apisecret|string|Mã bí mật truy cập|Required|
+|module|string| ""|Required|
+|action|string| "ListAllTbmt"|Required|
+|public_time_from|string|Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601, nếu không có giá trị sẽ lấy từ 0:00 Ngày hiện tại|Required|
+|public_time_to|string| Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601, nếu không có giá trị sẽ lấy giờ hiện tại|Required|
+|close_time_from|string|Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional|
+|close_time_to|string| Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional|
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
