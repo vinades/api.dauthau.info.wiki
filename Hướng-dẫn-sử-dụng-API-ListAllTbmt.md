@@ -16,6 +16,12 @@ Lấy danh sách TBMT
 |close_time_from|string|Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
 |close_time_to|string| Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
 
+- Tìm hiểu về dạng iso 8601 tại đây: [ISO_8601](https://vi.wikipedia.org/wiki/ISO_8601)
+- Hệ thống chấp nhận 1 số kiểu viết ngày giờ như sau:
+   - 2023-02-16T06:05:40+07:00
+   - 2023-02-16T06:05:40
+   - 2023-02-16
+
 Ví dụ viết bằng PHP:
 ```
 $request = [
