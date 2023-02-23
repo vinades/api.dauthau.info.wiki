@@ -4,14 +4,22 @@ Kiểm tra xem MST doanh nghiệp có trên hệ thống dauthau.info chưa
 
 #### Tham số có thể truyền vào:
 
+**Request Parameters**
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "ListBusinessReg"|Required||
+|mst|string|Chuỗi các MST của 1 hoặc nhiều doanh nghiệp, cách nhau bởi dấu phẩy, không quá 100 MST|Required||
+
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'ListBusinessReg', // Tên API được list bên dưới
-    'module' => '',
-    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'mst' => '0102775207,1702039666,1702103054,0102774258,1023057014,8563247859,0110188266'
 ];
 ```
