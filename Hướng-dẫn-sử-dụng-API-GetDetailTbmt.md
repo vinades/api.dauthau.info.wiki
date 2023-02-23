@@ -3,15 +3,21 @@
 Lấy các thông tin chi tiết của TBMT
 
 #### Tham số có thể truyền vào:
+|Parameter|Type|Description|Required|Default|
+|:-------|:-------|:-----|:-----|:-----|
+|apikey|string|Khóa truy cập|Required||
+|apisecret|string|Mã bí mật truy cập|Required||
+|action|string| "GetDetailTbmt"|Required||
+|id|int|ID của TBMT bên DauThau.info|Required||
 
+
+Ví dụ viết bằng PHP:
 ```
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'GetDetailTbmt', // Tên API được list bên dưới
-    'module' => '',
-    'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'id' => 1, //ID của TBMT bên DauThau.info
 ];
 ```
