@@ -8,11 +8,15 @@ Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu
 |Parameter|Type|Description|Required|Default|
 |:-------|:-------|:-----|:-----|:-----|
 |apikey|string|Khóa truy cập|Required||
-|apisecret|string|Mã bí mật truy cập|Required||
+|timestamp|int|Thời gian hiện tại dạng 11 số|Required||
+|hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListResultGoods"|Required||
 |mst|string| Mã số thuế của nhà thầu|Required||
 |id|int|ID của KQLCNT bên DauThau.info|Required||
 
+- hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
+1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
+2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
 
 Ví dụ viết bằng PHP:
 ```
