@@ -8,7 +8,8 @@ Lấy danh sách TBMT
 |Parameter|Type|Description|Required|Default|
 |:-------|:-------|:-----|:-----|:-----|
 |apikey|string|Khóa truy cập|Required||
-|apisecret|string|Mã bí mật truy cập|Required||
+|timestamp|int|Thời gian hiện tại dạng 11 số|Required||
+|hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListAllTbmt"|Required||
 |page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
@@ -16,6 +17,9 @@ Lấy danh sách TBMT
 |close_time_from|string|Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
 |close_time_to|string| Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
 
+- hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
+1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
+2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
 - Tìm hiểu về dạng iso 8601 tại đây: [ISO_8601](https://vi.wikipedia.org/wiki/ISO_8601)
 - Hệ thống chấp nhận 1 số kiểu viết ngày giờ như sau:
    - 2023-02-16T06:05:40+07:00
