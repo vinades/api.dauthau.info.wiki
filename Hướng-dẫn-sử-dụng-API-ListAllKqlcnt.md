@@ -8,11 +8,16 @@ Lấy các thông tin danh sách KQLCNT
 |Parameter|Type|Description|Required|Default|
 |:-------|:-------|:-----|:-----|:-----|
 |apikey|string|Khóa truy cập|Required||
-|apisecret|string|Mã bí mật truy cập|Required||
+|timestamp|int|Thời gian hiện tại dạng 11 số|Required||
+|hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListAllKqlcnt"|Required||
 |page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT) - Tối đa là 2000 |Optional|1|
 |finish_time_from|string|Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |finish_time_to|string| Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
+
+- hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
+1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
+2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
 
 - Tìm hiểu về dạng iso 8601 tại đây: [ISO_8601](https://vi.wikipedia.org/wiki/ISO_8601)
 - Hệ thống chấp nhận 1 số kiểu viết ngày giờ như sau:
