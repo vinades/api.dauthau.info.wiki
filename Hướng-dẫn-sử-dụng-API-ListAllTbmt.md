@@ -11,7 +11,7 @@ Lấy danh sách TBMT
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListAllTbmt"|Required||
-|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT) - Tối đa là 2000 |Optional|1|
+|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 TBMT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 |close_time_from|string|Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601|Optional||
@@ -42,7 +42,7 @@ $request = [
     'close_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
 ]; 
 ```
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 TBMT) - Tối đa là 2000
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 TBMT) - Tối đa là 2000
 * `public_time_from`: Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_to`: Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601
 * `close_time_from`: Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601
@@ -55,7 +55,7 @@ $request = [
     "code": "0000",
     "message": "",
     "total_pages": 1,
-    "page_size": 50,
+    "page_size": 20,
     "current_page": 1,
     "total_elements": 4,
     "content": [
@@ -96,7 +96,7 @@ $request = [
 }
 ```
 * `total_pages`: Tổng số trang
-* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
+* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 20)
 * `current_page`: Trang hiện tại
 * `total_elements`: Tổng số dữ liệu
 * `is_pay`: Request có tính phí không
