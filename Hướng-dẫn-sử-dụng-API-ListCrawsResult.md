@@ -11,7 +11,7 @@ Lấy danh sách KQLCNT mới bóc về
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListCrawsResult"|Required||
-|last_id|int|ID cuối cùng mã đã lấy, Chỉ hiển thị 50 cái theo id_craws nhỏ nhất|Required||
+|last_id|int|ID cuối cùng mã đã lấy, Chỉ hiển thị 20 cái theo id_craws nhỏ nhất|Required||
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
@@ -31,7 +31,7 @@ $request = [
 ];
 ```
 
-* `last_id`: ID cuối cùng mã đã lấy, Chỉ hiển thị 50 cái theo id_craws nhỏ nhất
+* `last_id`: ID cuối cùng mã đã lấy, Chỉ hiển thị 20 cái theo id_craws nhỏ nhất
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
