@@ -11,7 +11,7 @@ Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trún
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListKQLCNT"|Required||
-|page|int|Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)|Optional|1|
+|page|int|Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT)|Optional|1|
 |mst|string|MST của 01 doanh nghiệp|Required||
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
@@ -31,7 +31,7 @@ $request = [
 ```
 
 * `mst`: MST của 01 doanh nghiệp
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 50 KQLCNT)
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT)
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
@@ -41,7 +41,7 @@ $request = [
     "code": "0000",
     "message": "",
     "total_pages": 1,
-    "page_size": 50,
+    "page_size": 20,
     "current_page": 1,
     "total_elements": 4,
     "content": [
@@ -154,7 +154,7 @@ $request = [
 }
 ```
 * `total_pages`: Tổng số trang
-* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 50)
+* `page_size`: Số dữ liệu trên 1 trang (hiện tại để 20)
 * `current_page`: Trang hiện tại
 * `total_elements`: Tổng số dữ liệu
 * `is_pay`: Request có tính phí không
