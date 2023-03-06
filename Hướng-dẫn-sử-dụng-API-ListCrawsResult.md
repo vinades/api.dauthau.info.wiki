@@ -2,6 +2,10 @@
 
 Lấy danh sách KQLCNT mới bóc về
 
+- Khi khách hàng gọi API ListBusinessReg thì hệ thống sẽ lưu lại các mst hợp lệ
+- Trong quá trình lấy dữ liệu mới, nếu có KQLCNT mà các nhà thầu có mst tương ứng ở trên thì hệ thống sẽ đánh dấu lại KQLCNT đó
+- Khách hàng gọi đến API ListCrawsResult để lấy danh sách đó
+
 #### Tham số có thể truyền vào:
 
 **Request Parameters**
