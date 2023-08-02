@@ -11,7 +11,7 @@ Lấy các thông tin danh sách KHLCNT
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |action|string| "ListAllKhlcnt"|Required||
-|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT) - Tối đa là 2000 |Optional|1|
+|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 KHLCNT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 
@@ -31,14 +31,14 @@ $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
-    'action' => 'ListAllKqlcnt', // Tên API được list bên dưới
+    'action' => 'ListAllKhlcnt', // Tên API được list bên dưới
     'page' => 1, //Mặc định là 1
     'public_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
     'public_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
 ];
 ```
 
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT) - Tối đa là 2000
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KHLCNT) - Tối đa là 2000
 * `public_time_from`: Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_to`: Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601
 
