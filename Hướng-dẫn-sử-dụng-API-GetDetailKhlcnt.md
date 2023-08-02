@@ -1,6 +1,6 @@
 ### Tác dụng
 
-Lấy các thông tin chi tiết của Kqlcnt
+Lấy các thông tin chi tiết của Khlcnt
 
 #### Tham số có thể truyền vào:
 
@@ -24,7 +24,7 @@ $request = [
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // 
     'action' => 'GetDetailKhlcnt', // Tên API được list bên dưới
-    'id' => 1, //ID của KQLCNT bên DauThau.info
+    'id' => 1, //ID của KHLCNT bên DauThau.info
 ];
 ```
 
@@ -170,5 +170,5 @@ $request = [
 17. est_price_words: Dự toán gói thầu được duyệt sau khi phê duyệt KHLCNT (bằng chữ)
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
-* `1003`: No data input - Không có ID KQLCNT
+* `1003`: No data input - Không có ID KHLCNT
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
