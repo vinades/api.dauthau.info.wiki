@@ -8,6 +8,7 @@ Lấy các thông tin chi tiết của TBMT
 |apikey|string|Khóa truy cập|Required||
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
+|language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "GetDetailTbmt"|Required||
 |id|int|ID của TBMT bên DauThau.info|Required||
 
