@@ -10,6 +10,7 @@ Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu
 |apikey|string|Khóa truy cập|Required||
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
+|language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListResultGoods"|Required||
 |mst|string| Mã số thuế của nhà thầu|Required||
 |id|int|ID của KQLCNT bên DauThau.info|Required||
