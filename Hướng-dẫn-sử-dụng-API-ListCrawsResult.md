@@ -14,6 +14,7 @@ Lấy danh sách KQLCNT mới bóc về
 |apikey|string|Khóa truy cập|Required||
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
+|language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListCrawsResult"|Required||
 |last_id|int|ID cuối cùng mã đã lấy, Chỉ hiển thị 20 cái theo id_craws nhỏ nhất|Required||
 
