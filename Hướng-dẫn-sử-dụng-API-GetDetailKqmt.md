@@ -10,6 +10,7 @@ Lấy các thông tin chi tiết của Kqmt
 |apikey|string|Khóa truy cập|Required||
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
+|language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "GetDetailKqmt"|Required||
 |so_tbmt|varchar(15)|Số tbmt bên DauThau.info|Required||
 
