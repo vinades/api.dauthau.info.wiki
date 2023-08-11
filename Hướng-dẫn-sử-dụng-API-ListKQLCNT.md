@@ -10,6 +10,7 @@ Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trún
 |apikey|string|Khóa truy cập|Required||
 |timestamp|int|Thời gian hiện tại dạng 11 số|Required||
 |hashsecret|string|Mã bí mật đã được băm|Required||
+|language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListKQLCNT"|Required||
 |page|int|Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT)|Optional|1|
 |mst|string|MST của 01 doanh nghiệp|Required||
