@@ -5,6 +5,18 @@
 Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-g%C3%B3i-API-c%E1%BB%A7a-ph%E1%BA%A7n-m%E1%BB%81m-Dauthau.info).
 
 
+# Hướng dẫn gọi API bằng 1 số cách thông dụng.
+1. [Gọi API bằng PHP.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-b%E1%BA%B1ng-PHP)
+2. [Gọi API bằng phần mềm Postman.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-v%E1%BB%9Bi-Postman)
+
+## Có một số lưu ý khi gọi API
+1. Số request: 60 request/phút và tự động chặn 1 phút
+2. Cần request API từ 1 IP cố định
+
+## Một số mã lỗi được quy định khi gọi API
+
+Chi tiết [tại đây](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A3-l%E1%BB%97i-chung).
+
 # Danh sách các API của gói phần mềm API
 |STT|Tên API|Mô tả|Hoàn thành|
 |:-------|:-------|:-----|:-----|
@@ -16,9 +28,3 @@ Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com
 |6|[ListCrawsResult](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListCrawsResult)|Lấy danh sách KQLCNT mới bóc về|23/02/2023|
 |7|[ListKQLCNT](/vinades/api.dauthau.info/wiki//Hướng-dẫn-sử-dụng-API-ListKQLCNT)|Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu|23/02/2023|
 |8|[ListResultGoods](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListResultGoods)|Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu|23/02/2023|
-
-
-
-## Có một số lưu ý khi gọi API
-1. Số request: 60 request/phút và tự động chặn 1 phút
-2. Cần request API từ 1 IP cố định
