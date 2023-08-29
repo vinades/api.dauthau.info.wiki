@@ -2,6 +2,8 @@
 
 Để lấy dữ liệu dauthau.info có thể thực hiện qua API, Bạn cần đăng ký [gói phần mềm API](https://dauthau.asia/about/gioi-thieu-tinh-nang.html#API) của phần mềm [Dauthau.info](https://dauthau.asia/).
 
+Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-g%C3%B3i-API-c%E1%BB%A7a-ph%E1%BA%A7n-m%E1%BB%81m-Dauthau.info).
+
 
 # Danh sách các API của gói phần mềm API
 |STT|Tên API|Mô tả|Hoàn thành|
