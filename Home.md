@@ -1,11 +1,7 @@
 # Hướng dẫn  gọi API api.dauthau.info
 
-Để lấy dữ liệu dauthau.info có thể thực hiện qua API, Bạn cần liên hệ quản trị hệ thống để được cấp apikey và apisecret, chi tiết các thông tin cần có:
-1. Tên website
-2. Domain website chính
-3. Địa chỉ API của website
-4. IP máy chủ gọi API
-5. Thông tin lập trình viên để test API
+Để lấy dữ liệu dauthau.info có thể thực hiện qua API, Bạn cần đăng ký [công cụ API](https://dauthau.asia/about/gioi-thieu-tinh-nang.html#API) của phần mềm [Dauthau.info](https://dauthau.asia/).
+
 
 Danh sách các API, cách sử dụng xem tại trang liệt kê bên phải.
 
