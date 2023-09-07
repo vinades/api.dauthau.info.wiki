@@ -76,14 +76,27 @@ $request = [
 * `id`: ID Dự án
 * `code`: Số Dự án
 * `type`: Loại thông báo
-* ``:
-* ``:
-
-* ``:
-
-
-* `arr_contract`: Danh sách gói thầu, bao gồm:
-1. code: Số TBMT/TBMST
+* `name`: Tên dự án
+* `invest_target`: Mục tiêu đầu tư
+* `invest_scale`: Quy mô đầu tư
+* `investor`: Chủ đầu tư
+* `investor_code`: Mã chủ đầu tư
+* `competent_persons`: Người có thẩm quyền
+* `pperiod`: Thời gian thực hiện dự án
+* `project_type`: Nhóm dự án
+* `pform`: Hình thức quản lý dự án
+* `oda`: Sử dụng nguồn vốn ODA
+* `total_investment`: Tổng mức đầu tư
+* `book_number`: Số quyết định phê duyệt dự án
+* `accept_date`: Ngày phê duyệt
+* `decision_agency`: Cơ quan ban hành quyết định
+* `location`: Địa điểm
+* `total_investment_text`: Tổng mức đầu tư (bằng chữ)
+* `other_plans`: Danh sách khlcnt, bao gồm:
+1. code: Số KHLCNT
+2. title: Tên KHLCNT
+3. price: Tổng đầu tư
+`total_plan_price`: tổng đầu tư tất cả khlcnt
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
