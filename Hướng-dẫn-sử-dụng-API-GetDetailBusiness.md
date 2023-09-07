@@ -47,7 +47,7 @@ $request = [
         "address": "156/7A/1 - 156/7A/3 (1 Phần ) Đường Tô Hiến Thành.",
         "website": "",
         "tax_nation": "VN",
-        "businesstype": Công ty trách nhiệm hữu hạn một thành viên,
+        "businesstype": "Công ty trách nhiệm hữu hạn một thành viên",
         "dateestablished": "",
         "chartercapital": 0,
         "ngay_phe_duyet": "",
