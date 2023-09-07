@@ -1,6 +1,6 @@
 ### Tác dụng
 
-Lấy các thông tin danh sách Kqmt
+Lấy các thông tin danh sách KQMT
 
 #### Tham số có thể truyền vào:
 
@@ -12,7 +12,7 @@ Lấy các thông tin danh sách Kqmt
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListAllKqmt"|Required||
-|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 Kqmt) - Tối đa là 2000 |Optional|1|
+|page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQMT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 
@@ -39,7 +39,7 @@ $request = [
 ];
 ```
 
-* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 Kqmt) - Tối đa là 2000
+* `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQMT) - Tối đa là 2000
 * `public_time_from`: Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_to`: Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601
 
@@ -53,40 +53,98 @@ $request = [
     "total_pages": 1,
     "page_size": 20,
     "current_page": 1,
-    "total_elements": 4,
+    "total_elements": 10,
     "content": [
         {
-            "name": "Gói thầu số 26 (BH03-QT1): Bảo hiểm thi công xây dựng công trình và bảo hiểm trách nhiệm dân sự đối với bên thứ ba trong quá trình xây dựng nhà máy chính",        
-            "notify_no": "IB2200088130-01",
-            "bid_solicitor": "BAN QUẢN LÝ DỰ ÁN ĐIỆN 2 - CHI NHÁNH TẬP ĐOÀN ĐIỆN LỰC VIỆT NAM",
-            "public_time": "2023-07-28T10:00:00",
+            "id": 10,
+            "name": "Gói thầu số 01: Mua sắm thuốc Generic",
+            "notify_no": "IB2300199462-00",
+            "bid_solicitor": "Bệnh viện Trung ương Quân đội 108",
+            "public_time": "2023-09-07T15:00:00",
             "trang_thai": "Hoàn thành mở HSKT",
-            "so_luong_nha_thau": 1
+            "so_luong_nha_thau": 179
         },
         {
-            "name": "Gói thầu số 12: Thi công xây lắp công trình",
-            "notify_no": "IB2300021671-00",
-            "bid_solicitor": "Ban quản lý dự án đầu tư xây dựng khu vực huyện Châu Phú",
-            "public_time": "2023-03-20T08:00:00",
-            "trang_thai": "Hoàn thành mở HSTC",
-            "so_luong_nha_thau": 7
-        },
-        {
-            "name": "Mua sắm vật tư van của các hệ thống thiết bị khu vực lot 1 phục vụ đại tu năm 2023",
-            "notify_no": "IB2300034382-00",
-            "bid_solicitor": "CÔNG TY CỔ PHẦN ĐIỆN LỰC DẦU KHÍ NHƠN TRẠCH 2",
-            "public_time": "2023-03-28T14:00:00",
-            "trang_thai": "Hoàn thành ĐG HSDT",
+            "id": 2,
+            "name": "Gói thầu số 09: Bảo hiểm công trình",
+            "notify_no": "IB2300203764-02",
+            "bid_solicitor": "Ban Quản lý dự án đầu tư xây dựng thành phố Phủ Lý",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở thầu",
             "so_luong_nha_thau": 3
         },
         {
-            "name": "Trang bị thay thế máy lạnh cũ hư hỏng cho các trạm node và trạm lưu lượng cao khu vực Đài VT Đồng Nai, Đài VT Bình Dương thuộc Trung tâm Mạng lưới MobiFone Miền Na
-m - năm 2023",
-            "notify_no": "IB2300065271-01",
-            "bid_solicitor": "TRUNG TÂM MẠNG LƯỚI MOBIFONE MIỀN NAM-CHI NHÁNH TỔNG CÔNG TY VIỄN THÔNG MOBIFONE",
-            "public_time": "2023-05-05T09:00:00",
-            "trang_thai": "Hoàn thành ĐG HSDT",
-            "so_luong_nha_thau": 7
+            "id": 1,
+            "name": "Gói thầu 05/2023/ĐTXD/GT-02: Thi công xây lắp",
+            "notify_no": "IB2300205454-02",
+            "bid_solicitor": "CÔNG TY ĐIỆN LỰC THẠCH THẤT",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở HSKT",
+            "so_luong_nha_thau": 2
+        },
+        {
+            "id": 9,
+            "name": "Gói thầu số 04: Thi công xây dựng",
+            "notify_no": "IB2300211361-00",
+            "bid_solicitor": "Ban Quản lý dự án đầu tư xây dựng huyện Lục Ngạn",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 2
+        },
+        {
+            "id": 7,
+            "name": "Gói thầu: May đồng phục cho cán bộ Bệnh viện 09 năm 2023",
+            "notify_no": "IB2300211894-00",
+            "bid_solicitor": "Bệnh viện 09",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 3
+        },
+        {
+            "id": 8,
+            "name": "Phần xây dựng",
+            "notify_no": "IB2300212391-00",
+            "bid_solicitor": "Ủy ban nhân dân xã Phương Trung",
+            "public_time": "2023-09-07T15:00:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 1
+        },
+        {
+            "id": 6,
+            "name": "Gói số 03: Mua sắm thiết bị",
+            "notify_no": "IB2300213476-00",
+            "bid_solicitor": "PHÒNG VĂN HÓA VÀ THÔNG TIN",
+            "public_time": "2023-09-07T15:00:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 1
+        },
+        {
+            "id": 3,
+            "name": "Trang bị thiết bị ghi âm, ghi hình phục vụ công tác điều tra tại Hạt Kiểm lâm huyện An Lão và Tây Sơn",
+            "notify_no": "IB2300213665-00",
+            "bid_solicitor": "Chi cục Kiểm lâm tỉnh Bình Định",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 2
+        },
+        {
+            "id": 5,
+            "name": "Thực hiện Chương trình Kỹ Năng sống (hoạt động giáo dục STEAM) cho học sinh trường Tiểu học Thái Văn Lung từ 05/09/2023 - 31/05/2025",
+            "notify_no": "IB2300213710-00",
+            "bid_solicitor": "TRƯỜNG TIỂU HỌC THÁI VĂN LUNG",
+            "public_time": "2023-09-07T10:00:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 1
+        },
+        {
+            "id": 4,
+            "name": "Thuê đơn vị cung cấp dịch vụ: Lắp đặt 80 gian hàng tiêu chuẩn 3m x 3m (bao gồm bàn, ghế, khăn trải bàn, ổ điện kèm 2m dây điện) và 4 bộ dù 1 trụ đường kính 20m để 
+tổ chức triển lãm Ngày hội khởi nghiệp đổi mới sáng tạo thành phố Đà Nẵng - SURF 2023.",
+            "notify_no": "IB2300213735-00",
+            "bid_solicitor": "Trung tâm Hỗ trợ khởi nghiệp đổi mới sáng tạo Đà Nẵng",
+            "public_time": "2023-09-07T15:30:00",
+            "trang_thai": "Hoàn thành mở thầu",
+            "so_luong_nha_thau": 2
         }
     ],
     "is_pay": true
@@ -102,8 +160,9 @@ m - năm 2023",
 
 #### content (mảng dữ liệu cần quan tâm)
 
-* `name`: Tên tbmt
-* `notify_no`: Số tbmt
+* `id`: ID kqmt bên DauThau.info
+* `name`: Tên gói thầu
+* `notify_no`: Số TBMT
 * `bid_solicitor`: Tên bên mời thầu
 * `public_time`: Thời điểm công bố
 * `trang_thai`: Trạng thái mở thầu
