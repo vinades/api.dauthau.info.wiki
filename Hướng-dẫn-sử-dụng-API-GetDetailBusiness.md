@@ -111,7 +111,6 @@ $request = [
             "Bán buôn máy vi tính, thiết bị ngoại vi và phần mềm",
             "Bán buôn thiết bị và linh kiện điện tử, viễn thông"
         ],
-        "location": "Phường 15, Quận 10, TP.Hồ Chí Minh"
     },
     "is_pay": 1
 }
@@ -135,8 +134,6 @@ $request = [
 * `rep_position`: Chức vụ
 * `industry_dkkd`: Ngành nghề theo đkkd
 * `thong_tin_nganh_nghe`: Ngành nghề trên MSC
-* `location`: Địa chỉ 
-
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
