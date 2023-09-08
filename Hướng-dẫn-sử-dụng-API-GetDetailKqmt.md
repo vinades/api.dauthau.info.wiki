@@ -12,7 +12,7 @@ Lấy các thông tin chi tiết của Kqmt
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "GetDetailKqmt"|Required||
-|so_tbmt|varchar(15)|Số tbmt bên DauThau.info|Required||
+|id|varchar(15)|id kqmt bên DauThau.info|Required||
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
@@ -25,11 +25,11 @@ $request = [
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // 
     'action' => 'GetDetailKqmt', // Tên API được list bên dưới
-    'so_tbmt' => 1, //Số tbmt của Kqmt bên DauThau.info
+    'id' => 1, //Số tbmt của Kqmt bên DauThau.info
 ];
 ```
 
-* `so_tbmt`: Số tbmt của Kqmt bên DauThau.info
+* `id`: id kqmt của Kqmt bên DauThau.info
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
