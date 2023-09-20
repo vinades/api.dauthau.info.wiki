@@ -28,3 +28,13 @@ Chi tiết [tại đây](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A
 |6|[ListCrawsResult](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListCrawsResult)|Lấy danh sách KQLCNT mới bóc về|23/02/2023|
 |7|[ListKQLCNT](/vinades/api.dauthau.info/wiki//Hướng-dẫn-sử-dụng-API-ListKQLCNT)|Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu|23/02/2023|
 |8|[ListResultGoods](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListResultGoods)|Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu|23/02/2023|
+|9|[ListAllKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKhlcnt)|Lấy các thông tin danh sách KHLCNT||
+|10|[GetDetailKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKhlcnt)|Lấy các thông tin chi tiết của Khlcnt||
+|11|[ListAllDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllDadtpt)|Lấy các thông tin danh sách Dự án đầu tư phát triển||
+|12|[GetDetailDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailDadtpt)|Lấy các thông tin chi tiết của Dự án||
+|13|ListAllKqmt[ListAllKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqmt)|Lấy các thông tin danh sách KQMT||
+|14|[GetDetailKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKqmt)|Lấy các thông tin chi tiết của Kqmt||
+|15|[ListAllSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllSolicitor)|Lấy các thông tin danh sách Bên mời thầu||
+|16|[GetDetailSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailSolicitor)|Lấy các thông tin chi tiết của Bên mời thầu||
+|17|ListAllBusiness[ListAllBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllBusiness)|Lấy các thông tin danh sách Nhà thầu||
+|18|[GetDetailBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailBusiness)|Lấy các thông tin chi tiết của Nhà thầu||
