@@ -32,7 +32,7 @@ Chi tiết [tại đây](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A
 |10|[GetDetailKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKhlcnt)|Lấy các thông tin chi tiết của Khlcnt||
 |11|[ListAllDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllDadtpt)|Lấy các thông tin danh sách Dự án đầu tư phát triển||
 |12|[GetDetailDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailDadtpt)|Lấy các thông tin chi tiết của Dự án||
-|13|ListAllKqmt[ListAllKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqmt)|Lấy các thông tin danh sách KQMT||
+|13|[ListAllKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqmt)|Lấy các thông tin danh sách KQMT||
 |14|[GetDetailKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKqmt)|Lấy các thông tin chi tiết của Kqmt||
 |15|[ListAllSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllSolicitor)|Lấy các thông tin danh sách Bên mời thầu||
 |16|[GetDetailSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailSolicitor)|Lấy các thông tin chi tiết của Bên mời thầu||
