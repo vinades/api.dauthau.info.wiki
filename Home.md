@@ -7,7 +7,8 @@ Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com
 
 # Hướng dẫn gọi API bằng 1 số cách thông dụng.
 1. [Gọi API bằng PHP.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-b%E1%BA%B1ng-PHP)
-2. [Gọi API bằng phần mềm Postman.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-v%E1%BB%9Bi-Postman)
+2. [Gọi API bằng Python.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-b%E1%BA%B1ng-Python)
+3. [Gọi API bằng phần mềm Postman.](https://github.com/vinades/api.dauthau.info/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-test-API-v%E1%BB%9Bi-Postman)
 
 ## Có một số lưu ý khi gọi API
 1. Số request: 60 request/phút và tự động chặn 1 phút
