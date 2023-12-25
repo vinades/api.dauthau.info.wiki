@@ -1,12 +1,11 @@
-**Lưu ý: Ở bài viết này hướng dẫn test API GetDetailTbmt bằng Python, bạn cần cài đặt Python trước khi test**
+**Lưu ý: Ở bài viết này hướng dẫn test API GetDetailTbmt bằng Python, bạn cần cài đặt Python và các thư viên requests, hashlib, time trước khi test**
+
 
 Bước 1: Tạo file đặt tên là testapi.py
 
 Bước 2: Trong file testapi.py, điền nội dung mã code như sau:
 
 ```py
-<?php
-
 import requests
 import hashlib
 from time import time
