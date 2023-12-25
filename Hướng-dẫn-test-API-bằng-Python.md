@@ -3,7 +3,7 @@
 
 Bước 1: Tạo file đặt tên là testapi.py
 
-Bước 2: Trong file testapi.py, điền nội dung mã code như sau:
+Bước 2: Trong file testapi.py, điền nội dung mã code như sau (phương thức xác thực để lấy key là md5_verify trên hệ thống DauThau.info):
 
 ```py
 import requests
