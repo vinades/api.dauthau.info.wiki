@@ -46,10 +46,10 @@ print(responsive)
 
 Bước 3: Mở cmd chứa file python, gõ `python testapi.ph` có dạng như sau và bấm Enter
 
-![image](https://github.com/vinades/api.dauthau.info/assets/65168430/675b62bb-44ee-467a-a28a-674d8e7c735e)
+![image](https://github.com/vinades/api.dauthau.info/assets/65168430/8f6eaa10-2e4c-4cb1-9897-c7caffbe09e4)
 
 Nếu dữ liệu trả về dạng sau là đã kết nối và lấy dữ liệu thành công
 
-![image](https://github.com/vinades/api.dauthau.info/assets/65168430/75a85251-f850-4c16-85f1-8f9c0ec9e605)
+![image](https://github.com/vinades/api.dauthau.info/assets/65168430/7754bf70-a167-41ce-8569-6a8c6a20ac10)
 
 - Nếu kết quả trả về là lỗi thì quý khách có thể kiểm tra mã lỗi tại [Mã lỗi chung](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A3-l%E1%BB%97i-chung)
