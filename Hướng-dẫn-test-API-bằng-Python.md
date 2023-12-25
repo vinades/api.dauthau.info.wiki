@@ -44,7 +44,7 @@ responsive = response.json()
 print(responsive)
 ```
 
-Bước 3: Mở cmd chứa file python, gõ `python testapi.ph` có dạng như sau và bấm Enter
+Bước 3: Mở cmd chứa file python, gõ `python testapi.py` có dạng như sau và bấm Enter
 
 ![image](https://github.com/vinades/api.dauthau.info/assets/65168430/8f6eaa10-2e4c-4cb1-9897-c7caffbe09e4)
 
