@@ -2,6 +2,9 @@
 
 Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu
 
+### LƯU Ý
+Cần gọi 1 lần MST cần tìm với API ListBusinessReg để hệ thống đánh dấu lại
+
 #### Tham số có thể truyền vào:
 
 **Request Parameters**
