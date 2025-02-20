@@ -64,6 +64,7 @@ $request = [
         "thoi_diem_mo_thau": "10:00 2022-11-30",
         "dia_diem_mo_thau": "Văn phòng Tổng công ty Cảng hàng không Việt Nam - CTCP: 58 Trường Sơn, Phường 2, Quận Tân Bình",
         "gia_goi_thau": "35.233.712.322.150 VND",
+        "gia_du_toan": "35.233.712.322.150 VND",
         "so_tien_chu_gia_goi": "Ba mươi lăm nghìn tỷ hai trăm ba mươi ba tỷ bảy trăm mười hai triệu ba trăm hai mươi hai nghìn một trăm năm mươi đồng chẵn",
         "hinh_thuc_dam_bao": "Thư bảo lãnh hoặc đặt cọc bằng séc",
         "so_tien_dam_bao": "354.000.000.000 VND",
@@ -110,6 +111,7 @@ $request = [
 * `thoi_diem_mo_thau`: Thời điểm mở thầu
 * `dia_diem_mo_thau`: Địa điểm mở thầu
 * `gia_goi_thau`: Giá gói thầu
+* `gia_du_toan`: Giá dự toán
 * `so_tien_chu_gia_goi`: Dự toán gói thầu (bằng chữ)
 * `hinh_thuc_dam_bao`: Hình thức đảm bảo
 * `so_tien_dam_bao`: Số tiền đảm bảo
