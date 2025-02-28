@@ -66,6 +66,9 @@ $request = [
                 "id": 1,
                 "ten_nha_thau": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ SẢN XUẤT HỢP PHÁT",
                 "so_dkkd": "vn0101373921",
+                "gia_du_thau": 5096636000,
+                "gia_sau_giam": 5045669640,
+                "tyle_giamgia": "1",
                 "hieu_luc_hsdxtc": 120,
                 "hieu_luc_bao_dam": 150,
                 "thoi_gian_thuc_hien": "120 Ngày",
@@ -157,10 +160,13 @@ $request = [
 1. id: Số thứ tự
 2. ten_nha_thau: Tên nhà thầu
 3. so_dkkd: Số đăng ký kinh doanh
-4. hieu_luc_hsdxtc: Hiệu lực HSĐXKT
-5. hieu_luc_bao_dam: Hiệu lực BĐDT
-6. thoi_gian_thuc_hien: Thời gian thực hiện
-7. bao_dam: Bảo đảm dự thầu
+4. gia_du_thau: Giá dự thầu
+5. gia_sau_giam: Giá dự thầu sau khi giảm
+6. tyle_giamgia: Tỷ lệ giảm giá dự thầu (%)
+7. hieu_luc_hsdxtc: Hiệu lực HSĐXKT
+8. hieu_luc_bao_dam: Hiệu lực BĐDT
+9. thoi_gian_thuc_hien: Thời gian thực hiện
+10. bao_dam: Bảo đảm dự thầu
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
 * `1003`: No data input - Không có số tbmt
