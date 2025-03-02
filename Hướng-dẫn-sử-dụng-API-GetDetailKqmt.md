@@ -25,7 +25,7 @@ $request = [
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // 
     'action' => 'GetDetailKqmt', // Tên API được list bên dưới
-    'id' => 1, //Số tbmt của Kqmt bên DauThau.info
+    'id' => 1, //id của Kqmt bên DauThau.info
 ];
 ```
 
