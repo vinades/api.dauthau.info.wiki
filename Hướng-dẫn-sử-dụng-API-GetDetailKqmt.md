@@ -39,94 +39,115 @@ $request = [
     "code": "0000",
     "message": "",
     "content": {
-        "goi_thau": "Trang bị thay thế máy lạnh cũ hư hỏng cho các trạm node và trạm lưu lượng cao khu vực Đài VT Tiền Giang, Đài VT Cần Thơ thuộc Trung tâm mạng lưới MobiFone miền Nam
- - năm 2023",
-        "so_tbmt": "IB2300069324-00",
-        "chu_dau_tu": null,
-        "ben_moi_thau": "TRUNG TÂM MẠNG LƯỚI MOBIFONE MIỀN NAM-CHI NHÁNH TỔNG CÔNG TY VIỄN THÔNG MOBIFONE",
-        "id_loai": "Hàng hóa",
-        "phuongthuc": "Một giai đoạn hai túi hồ sơ",
-        "id_khlcnt": "PL2300041453",
-        "contract_period": 120,
+        "goi_thau": "Gói thầu số 06: Thi công xây dựng công trình Chống thấm mặt đường Đường tỉnh 915 (Km29+700-Km31+300; Km35+637-Km40+937), huyện Trà Cú",
+        "so_tbmt": "IB2300130122-00",
+        "chu_dau_tu": "CÔNG TY CP TƯ VẤN & XÂY DỰNG HẠ TẦNG KỸ THUẬT BỀN VỮNG CỬU LONG",
+        "ben_moi_thau": "CÔNG TY CP TƯ VẤN & XÂY DỰNG HẠ TẦNG KỸ THUẬT BỀN VỮNG CỬU LONG",
+        "id_loai": "Xây lắp",
+        "phuongthuc": "Một giai đoạn một túi hồ sơ",
+        "id_khlcnt": "PL2300090840",
+        "contract_period": 90,
         "hinh_thuc_lc": "Đấu thầu rộng rãi",
-        "hinh_thuc_hd": "Theo đơn giá cố định",
-        "thoi_diem_mo_thau": "2023-05-12T09:30:00",
-        "thoi_diem_hoan_thanh": "2023-05-12T09:35:49",
-        "gia_goi_thau": 14286131640,
-        "so_luong_nha_thau": 7,
+        "hinh_thuc_hd": "Trọn gói",
+        "thoi_diem_mo_thau": "2023-06-26T16:00:00",
+        "thoi_diem_hoan_thanh": "2023-06-26T16:03:40",
+        "gia_goi_thau": 5134494655,
+        "so_luong_nha_thau": 4,
         "danhgia_gia": "",
         "danhgia_kt": "Chấm điểm",
         "ly_do_huy": "",
         "bid_estimate_price": 0,
-        "title_khlcnt": "Bảo dưỡng, sửa chữa trụ sở Ủy ban MTTQ Việt Nam tỉnh Thái Bình",
-        "trang_thai_title": null,
-        "gia_goi_thau_format": "14.286.131.640 VND",
+        "nguon_von": "Ngân sách tỉnh năm 2023 (nguồn sự nghiệp thường xuyên)",
+        "trang_thai_title": "Hoàn thành mở thầu",
+        "gia_goi_thau_format": "5.134.494.655 VND",
+        "hinh_thuc_nhan_hs": "Đấu thầu qua mạng",
+        "title_khlcnt": "",
+        "dia_diem_mo_thau": "Website: http://muasamcong.mpi.gov.vn",
         "business": {
-            "1": {
-                "id": 1,
-                "ten_nha_thau": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ SẢN XUẤT HỢP PHÁT",
-                "so_dkkd": "vn0101373921",
-                "gia_du_thau": 5096636000,
-                "gia_sau_giam": 5045669640,
-                "tyle_giamgia": "1",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 150,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
-            },
-            "2": {
-                "id": 2,
-                "ten_nha_thau": "CÔNG TY TNHH XÂY DỰNG - KỸ THUẬT ĐIỆN SÔNG TIỀN",
-                "so_dkkd": "vn1500977758",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 120,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
-            },
             "3": {
                 "id": 3,
-                "ten_nha_thau": "CÔNG TY CỔ PHẦN ĐIỆN  MÁY R.E.E",
-                "so_dkkd": "vn0304138049",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 150,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
+                "ten_nha_thau": "CÔNG TY TNHH XÂY DỰNG THƯƠNG MẠI DỊCH VỤ THUẬN THIÊN THÀNH",
+                "so_dkkd": "vn1801439270",
+                "ten_lien_danh": "Liên danh Công ty Thuận Thiên Thành và Công ty số 2-715",
+                "partnership": 2,
+                "gia_du_thau": 4739405854,
+                "gia_sau_giam": 4206222695.425,
+                "tyle_giamgia": "11",
+                "hieu_luc_hsdxtc": 90,
+                "hieu_luc_bao_dam": 120,
+                "thoi_gian_thuc_hien": "90 Ngày",
+                "bao_dam": 77000000,
+                "step_fail": "",
+                "reason_fail": "",
+                "ghichu": "Đạt kỹ thuật"
             },
             "4": {
                 "id": 4,
-                "ten_nha_thau": "CÔNG TY TNHH ELECENTER",
-                "so_dkkd": "vn0314094231",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 150,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
+                "ten_nha_thau": "CÔNG TY SỐ 2-715",
+                "so_dkkd": "",
+                "ten_lien_danh": "Liên danh Công ty Thuận Thiên Thành và Công ty số 2-715",
+                "partnership": 3,
+                "gia_du_thau": 4739405854,
+                "gia_sau_giam": 4206222695.425,
+                "tyle_giamgia": "11",
+                "hieu_luc_hsdxtc": 90,
+                "hieu_luc_bao_dam": 120,
+                "thoi_gian_thuc_hien": "90 Ngày",
+                "bao_dam": 77000000,
+                "step_fail": "",
+                "reason_fail": "",
+                "ghichu": "Đạt kỹ thuật"
             },
             "5": {
                 "id": 5,
-                "ten_nha_thau": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ THUẬN THIÊN VƯỢNG",
-                "so_dkkd": "vn0401438746",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 150,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
+                "ten_nha_thau": "CÔNG TY TNHH MỘT THÀNH VIÊN XÂY DỰNG AN TRƯỜNG",
+                "so_dkkd": "vn1801473264",
+                "ten_lien_danh": "",
+                "partnership": 1,
+                "gia_du_thau": 4853478858,
+                "gia_sau_giam": 4853478858,
+                "tyle_giamgia": "0",
+                "hieu_luc_hsdxtc": 90,
+                "hieu_luc_bao_dam": 120,
+                "thoi_gian_thuc_hien": "90 Ngày",
+                "bao_dam": 77000000,
+                "step_fail": "",
+                "reason_fail": "",
+                "ghichu": "Đạt kỹ thuật"
             },
             "6": {
                 "id": 6,
-                "ten_nha_thau": "TỔNG CÔNG TY CỔ PHẦN CÔNG TRÌNH VIETTEL",
-                "so_dkkd": "vn0104753865",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 150,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
+                "ten_nha_thau": "CÔNG TY TNHH  MỘT THÀNH VIÊN THỊNH HƯNG PHÁT",
+                "so_dkkd": "vn1400694354",
+                "ten_lien_danh": "",
+                "partnership": 1,
+                "gia_du_thau": 4351243914,
+                "gia_sau_giam": 4351243914,
+                "tyle_giamgia": "0",
+                "hieu_luc_hsdxtc": 90,
+                "hieu_luc_bao_dam": 120,
+                "thoi_gian_thuc_hien": "90 Ngày",
+                "bao_dam": 77000000,
+                "step_fail": "",
+                "reason_fail": "",
+                "ghichu": "Đạt kỹ thuật"
             },
             "7": {
                 "id": 7,
-                "ten_nha_thau": "CÔNG TY CỔ PHẦN QUỐC TẾ VNLIGHT",
-                "so_dkkd": "vn0401662610",
-                "hieu_luc_hsdxtc": 120,
-                "hieu_luc_bao_dam": 151,
-                "thoi_gian_thuc_hien": "120 Ngày",
-                "bao_dam": 165000000
+                "ten_nha_thau": "CÔNG TY TNHH XÂY DỰNG HỒNG HÀ",
+                "so_dkkd": "vn0305213725",
+                "ten_lien_danh": "",
+                "partnership": 1,
+                "gia_du_thau": 5129446085,
+                "gia_sau_giam": 5026857163.3,
+                "tyle_giamgia": "2",
+                "hieu_luc_hsdxtc": 90,
+                "hieu_luc_bao_dam": 120,
+                "thoi_gian_thuc_hien": "90 Ngày",
+                "bao_dam": 77000000,
+                "step_fail": "",
+                "reason_fail": "",
+                "ghichu": "Đạt kỹ thuật"
             }
         }
     },
@@ -160,13 +181,19 @@ $request = [
 1. id: Số thứ tự
 2. ten_nha_thau: Tên nhà thầu
 3. so_dkkd: Số đăng ký kinh doanh
-4. gia_du_thau: Giá dự thầu
-5. gia_sau_giam: Giá dự thầu sau khi giảm
-6. tyle_giamgia: Tỷ lệ giảm giá dự thầu (%)
-7. hieu_luc_hsdxtc: Hiệu lực HSĐXKT
-8. hieu_luc_bao_dam: Hiệu lực BĐDT
-9. thoi_gian_thuc_hien: Thời gian thực hiện
-10. bao_dam: Bảo đảm dự thầu
+4. ten_lien_danh: Tên liên danh
+5. partnership: vị trí trong liên danh (1. Độc lập; 2. Liên danh chính; 3. Liên danh phụ)
+6. gia_du_thau: Giá dự thầu
+7. gia_sau_giam: Giá dự thầu sau khi giảm
+8. tyle_giamgia: Tỷ lệ giảm giá dự thầu (%)
+9. hieu_luc_hsdxtc: Hiệu lực HSĐXKT
+10. hieu_luc_bao_dam: Hiệu lực BĐDT
+11. thoi_gian_thuc_hien: Thời gian thực hiện
+12. bao_dam: Bảo đảm dự thầu
+13. step_fail: Bước trượt đánh giá NTDKT
+14. reason_fail: Lý do không đạt
+15. ghichu: Ghi chú
+
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
 * `1003`: No data input - Không có số tbmt
