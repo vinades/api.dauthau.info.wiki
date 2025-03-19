@@ -182,7 +182,7 @@ $request = [
 2. ten_nha_thau: Tên nhà thầu
 3. so_dkkd: Số đăng ký kinh doanh
 4. ten_lien_danh: Tên liên danh
-5. partnership: vị trí trong liên danh (1. Độc lập; 2. Liên danh chính; 3. Liên danh phụ)
+5. partnership: vị trí trong liên danh
 6. gia_du_thau: Giá dự thầu
 7. gia_sau_giam: Giá dự thầu sau khi giảm
 8. tyle_giamgia: Tỷ lệ giảm giá dự thầu (%)
