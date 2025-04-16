@@ -28,7 +28,7 @@ $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
-    'action' => 'KQLCNT', // Tên API được list bên dưới
+    'action' => 'ListKQLCNT', // Tên API được list bên dưới
     'page' => 1,
     'mst' => '0102775207'
 ];
