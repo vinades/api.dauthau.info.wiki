@@ -77,7 +77,34 @@ $request = [
         "nhan_su_chu_chot": "",
         "hang_muc_xay_lap": "",
         "thiet_bi_thi_cong": "",
-        "dieu_kien_hop_dong": ""
+        "dieu_kien_hop_dong": "",
+        "reason_cancel": "Lý do hủy thầu",
+        "cancel_no": "Số quyết định",
+        "cancel_date_no": "Ngày phê duyệt quyết định",
+        "cancel_date": "Thời điểm huỷ thầu	",
+        "list_delay": [
+            {
+                "time_renew": "Thời điểm gia hạn",
+                "time_close_old": "Thời điểm đóng thầu cũ",
+                "time_close_new": "Thời điểm đóng thầu mới",
+                "time_open_old": "Thời điểm mở thầu cũ",
+                "time_open_new": "Thời điểm mở thầu mới"
+            }
+        ],
+        "clarify_list": [
+            {
+                "clarify_id": "ID làm rõ HSMT",
+                "reg_no": "Số văn bản",
+                "req_name": "Tên nhà thầu yêu cầu",
+                "clarify_req_content": "Nội dung yêu cầu làm rõ",
+                "clarify_res_content": "Nội dung trả lời làm rõ",
+                "sign_req_date": "Thời gian yêu cầu làm rõ",
+                "sign_res_date": "Thời gian trả lời làm rõ"
+            }
+        ],
+        "total_lots": "Tổng số lượng phân lô",
+        "thoi_han_dam_bao": "Thời hạn hiệu lực của bảo đảm dự thầu",
+        "link_dtinfo": "Link chi tiết TBMT trên DauThau.info"
     }
 }
 
@@ -125,7 +152,36 @@ $request = [
 * `hang_muc_xay_lap`: Hạng mục xây lắp
 * `thiet_bi_thi_cong`: Thiết bị thi công
 * `dieu_kien_hop_dong`: Điều kiện hợp đồng
+* `reason_cancel`: Lý do hủy thầu
+* `cancel_no`: Số quyết định
+* `cancel_date_no`: Ngày phê duyệt quyết định	
+* `cancel_date`: Thời điểm huỷ thầu
+* `list_delay`: Danh sách thông tin gia hạn thầu
+  * `time_renew`: Thời điểm gia hạn
+  * `time_close_old`: Thời điểm đóng thầu cũ
+  * `time_close_new`: Thời điểm đóng thầu mới
+  * `time_open_old`: Thời điểm mở thầu cũ
+  * `time_open_new`: Thời điểm mở thầu mới
+* `clarify_list`: Danh sách thông tin làm rõ HSMT
+  * `clarify_id`: ID làm rõ HSMT
+  * `reg_no`: Số văn bản
+  * `req_name`: Tên nhà thầu yêu cầu
+  * `clarify_req_content`: Nội dung yêu cầu làm rõ
+  * `clarify_res_content`: Nội dung trả lời làm rõ
+  * `sign_req_date`: Thời gian yêu cầu làm rõ
+  * `sign_res_date`: Thời gian trả lời làm rõ
+* `total_lots`: Tổng số lượng phân lô
+* `thoi_han_dam_bao`: Thời hạn hiệu lực của bảo đảm dự thầu
+* `link_dtinfo`: Link chi tiết TBMT trên DauThau.info
 
+#### Lưu ý về một số trường đặc biệt:
+
+1. **list_delay**: 
+   - Nếu TBMT không có dữ liệu gia hạn: trường này sẽ là string rỗng ("")
+
+2. **clarify_list**: 
+   - Trường này chỉ xuất hiện trong kết quả trả về khi TBMT có dữ liệu làm rõ HSMT
+   - Nếu TBMT không có dữ liệu làm rõ HSMT: trường này sẽ không tồn tại trong kết quả trả về
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về

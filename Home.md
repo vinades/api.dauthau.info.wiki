@@ -23,19 +23,20 @@ Chi tiết [tại đây](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A
 |:-------|:-------|:-----|:-----|
 |1|[GetDetailKqlcnt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKqlcnt)|Lấy các thông tin chi tiết của Kqlcnt|23/02/2023|
 |2|[GetDetailTbmt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailTbmt)|Lấy các thông tin chi tiết của TBMT|23/02/2023|
-|3|[ListAllKqlcnt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqlcnt)|Lấy các thông tin danh sách KQLCNT|23/02/2023|
-|4|[ListAllTbmt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllTbmt)|Lấy các thông tin danh sách TBMT|23/02/2023|
-|5|[ListBusinessReg](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListBusinessReg)|Kiểm tra xem MST doanh nghiệp có trên hệ thống dauthau.info chưa|23/02/2023|
-|6|[ListCrawsResult](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListCrawsResult)|Lấy danh sách KQLCNT mới bóc về|23/02/2023|
-|7|[ListKQLCNT](/vinades/api.dauthau.info/wiki//Hướng-dẫn-sử-dụng-API-ListKQLCNT)|Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu|23/02/2023|
-|8|[ListResultGoods](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListResultGoods)|Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu|23/02/2023|
-|9|[ListAllKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKhlcnt)|Lấy các thông tin danh sách KHLCNT|20/09/2023|
-|10|[GetDetailKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKhlcnt)|Lấy các thông tin chi tiết của Khlcnt|20/09/2023|
-|11|[ListAllDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllDadtpt)|Lấy các thông tin danh sách Dự án đầu tư phát triển|20/09/2023|
-|12|[GetDetailDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailDadtpt)|Lấy các thông tin chi tiết của Dự án|20/09/2023|
-|13|[ListAllKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqmt)|Lấy các thông tin danh sách KQMT|20/09/2023|
-|14|[GetDetailKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKqmt)|Lấy các thông tin chi tiết của Kqmt|20/09/2023|
-|15|[ListAllSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllSolicitor)|Lấy các thông tin danh sách Bên mời thầu|20/09/2023|
-|16|[GetDetailSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailSolicitor)|Lấy các thông tin chi tiết của Bên mời thầu|20/09/2023|
-|17|[ListAllBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllBusiness)|Lấy các thông tin danh sách Nhà thầu|20/09/2023|
-|18|[GetDetailBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailBusiness)|Lấy các thông tin chi tiết của Nhà thầu|20/09/2023|
+|3|[GetDetailLots](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailLots)|Lấy các thông tin chi tiết của bảng phân lô TBMT|21/04/2025|
+|4|[ListAllKqlcnt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqlcnt)|Lấy các thông tin danh sách KQLCNT|23/02/2023|
+|5|[ListAllTbmt](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllTbmt)|Lấy các thông tin danh sách TBMT|23/02/2023|
+|6|[ListBusinessReg](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListBusinessReg)|Kiểm tra xem MST doanh nghiệp có trên hệ thống dauthau.info chưa|23/02/2023|
+|7|[ListCrawsResult](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListCrawsResult)|Lấy danh sách KQLCNT mới bóc về|23/02/2023|
+|8|[ListKQLCNT](/vinades/api.dauthau.info/wiki//Hướng-dẫn-sử-dụng-API-ListKQLCNT)|Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu|23/02/2023|
+|9|[ListResultGoods](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListResultGoods)|Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu|23/02/2023|
+|10|[ListAllKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKhlcnt)|Lấy các thông tin danh sách KHLCNT|20/09/2023|
+|11|[GetDetailKhlcnt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKhlcnt)|Lấy các thông tin chi tiết của Khlcnt|20/09/2023|
+|12|[ListAllDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllDadtpt)|Lấy các thông tin danh sách Dự án đầu tư phát triển|20/09/2023|
+|13|[GetDetailDadtpt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailDadtpt)|Lấy các thông tin chi tiết của Dự án|20/09/2023|
+|14|[ListAllKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllKqmt)|Lấy các thông tin danh sách KQMT|20/09/2023|
+|15|[GetDetailKqmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailKqmt)|Lấy các thông tin chi tiết của Kqmt|20/09/2023|
+|16|[ListAllSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllSolicitor)|Lấy các thông tin danh sách Bên mời thầu|20/09/2023|
+|17|[GetDetailSolicitor](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailSolicitor)|Lấy các thông tin chi tiết của Bên mời thầu|20/09/2023|
+|18|[ListAllBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllBusiness)|Lấy các thông tin danh sách Nhà thầu|20/09/2023|
+|19|[GetDetailBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailBusiness)|Lấy các thông tin chi tiết của Nhà thầu|20/09/2023|
