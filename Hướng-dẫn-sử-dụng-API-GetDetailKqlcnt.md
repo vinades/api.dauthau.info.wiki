@@ -58,6 +58,7 @@ $request = [
         "number_document": "Số 364/QĐ-BV ngày 21/9/2022",
         "decision_agency": "Bệnh viện 331",
         "date_approval": "09:36 2022-09-21",
+        "project_name": "",
         "hanghoa": [
             {
                 "goods_name": "",
@@ -90,7 +91,9 @@ $request = [
                 "orgcode": "vn0401340331",
                 "no_business_licence": "0401340331",
                 "old_business_licence": "",
-                "bidder_name": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI VÂN THÔNG"
+                "bidder_name": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI VÂN THÔNG",
+                "partnership": "1",
+                "joint_venture": ""
             }
         ]
     }
@@ -102,8 +105,8 @@ $request = [
 * `code`: Mã TBMT
 * `type_bid`: Hình thức LCNT
 * `title`: Tên gói thầu
-* `solicitor`: Chủ đầu tư
-* `investor`: Bên mời thầu
+* `solicitor`: Bên mời thầu
+* `investor`: Chủ đầu tư
 * `cat`: Hình thức dự thầu
 * `post_time`: Ngày đăng
 * `bid_price`: Giá gói thầu
@@ -118,6 +121,7 @@ $request = [
 * `number_document`: Số quyết định phê duyệt
 * `decision_agency`: Cơ quan phê duyệt
 * `date_approval`: Ngày phê duyệt
+* `project_name` : Tên dự án
 * `hanghoa`: Danh sách hàng hoá, bao gồm:
 1. goods_name: Tên hàng hoá
 2. sign_product: KÍ HIỆU NHÃN, MÁC CỦA SẢN PHẨM
@@ -139,6 +143,8 @@ $request = [
 2. no_business_licence: mst mới
 3. old_business_licence: mst cũ
 4. bidder_name: tên nhà thầu
+5. joint_venture: tên liên danh
+6. partnership: vai trò
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
