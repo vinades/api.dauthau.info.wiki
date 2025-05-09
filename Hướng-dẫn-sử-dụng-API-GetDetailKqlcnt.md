@@ -93,7 +93,14 @@ $request = [
                 "old_business_licence": "",
                 "bidder_name": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI VÂN THÔNG",
                 "partnership": "1",
-                "joint_venture": ""
+                "joint_venture": "",
+                "bid_price": "318937014000",
+                "tender_price_discount": "0",
+                "num_goods": "0",
+                "type_contract": "Trọn gói",
+                "cperiod": "20",
+                "cperiod_unit": "D",
+                "bidwinningprice": 87960000,
             }
         ]
     }
@@ -145,6 +152,13 @@ $request = [
 4. bidder_name: tên nhà thầu
 5. joint_venture: tên liên danh
 6. partnership: vai trò
+7. bid_price: giá dự thầu
+8. tender_price_discount: giá dự thầu sau giảm 
+9. num_goods: số mặt hàng trúng thầu theo phân lô	
+10. type_contract: loại hợp đồng	
+11. cperiod: thời gian thực hiện hợp đồng	
+12. cperiod_unit: đơn vị thời gian thực hiện hợp đồng	
+13. bidwinningprice: giá trúng thầu MSC mới	
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
