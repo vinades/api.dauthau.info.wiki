@@ -85,7 +85,14 @@ $request = [
                 "thanhtien": 0
             }
         ],
-        "fail_business": [],
+        "fail_business": [
+            {
+                "orgcode": "vn0106324484",
+                "bid_title": "CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI QUỐC TẾ CHÂU ANH PHÁT",
+                "reason": "Giá dự thầu cao hơn",
+                "joint_venture": null
+            }
+        ],
         "succ_business": [
             {
                 "orgcode": "vn0401340331",
@@ -101,6 +108,8 @@ $request = [
                 "cperiod": "20",
                 "cperiod_unit": "D",
                 "bidwinningprice": 87960000,
+                "win_price_number": 170000000,
+                "tender_price": "170000000"
             }
         ]
     }
@@ -142,9 +151,9 @@ $request = [
 10. thanhtien: Tổng số tiền
 * `fail_business`:
 1. orgcode: Mã nhà thầu
-2. no_business_licence: mst mới
-3. old_business_licence: mst cũ
-4. bidder_name: tên nhà thầu
+2. bid_title: Tên nhà thầu
+3. reason: Lý do trượt
+4. joint_venture: Tên liên danh
 * `succ_business`:
 1. orgcode: Mã nhà thầu
 2. no_business_licence: mst mới
@@ -159,6 +168,8 @@ $request = [
 11. cperiod: thời gian thực hiện hợp đồng	
 12. cperiod_unit: đơn vị thời gian thực hiện hợp đồng	
 13. bidwinningprice: giá trúng thầu MSC mới	
+14. win_price_number: giá trúng thầu 
+15. tender_price: giá dự thầu 
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
