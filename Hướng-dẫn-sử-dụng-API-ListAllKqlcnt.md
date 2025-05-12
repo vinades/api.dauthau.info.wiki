@@ -12,6 +12,7 @@ Lấy các thông tin danh sách KQLCNT
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListAllKqlcnt"|Required||
+|is_change|int| Đánh dấu lấy toàn bộ dữ liệu hay chỉ lấy những dữ liệu có sự thay đổi|Optional|0|
 |page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT) - Tối đa là 2000 |Optional|1|
 |finish_time_from|string|Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |finish_time_to|string| Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
@@ -33,6 +34,7 @@ $request = [
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
     'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'ListAllKqlcnt', // Tên API được list bên dưới
+    'is_change' => 0, //Mặc định là 0
     'page' => 1, //Mặc định là 1
     'finish_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
     'finish_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
@@ -40,6 +42,7 @@ $request = [
 ```
 
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KQLCNT) - Tối đa là 2000
+* `is_change`:  0: Lấy toàn bộ dữ liệu; 1: lấy các dữ liệu có sự thay đổi
 * `finish_time_from`: Thời điểm kết thúc từ ... Chú ý: viết đúng theo dạng iso 8601
 * `finish_time_to`: Thời điểm kết thúc đến ... Chú ý: viết đúng theo dạng iso 8601
 
