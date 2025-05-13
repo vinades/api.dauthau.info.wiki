@@ -46,6 +46,7 @@ $request = [
         "investor": 0,
         "cat": "Đầu thầu trực tiếp",
         "post_time": "09:36 2022-09-21",
+        "open_time": "",
         "bid_price": "99.455.600 VND",
         "price_estimate": null,
         "finish_time": "16:40 2022-09-21",
@@ -53,11 +54,14 @@ $request = [
         "document_approval": "QĐ trúng thầu_0001.pdf",
         "is_domestic": "Trong nước",
         "pt_lcnt": "Một giai đoạn một túi hồ sơ",
-        "bidfieid": "Hàng hóa",
+        "bidfield": "Hàng hóa",
         "report_filename": "",
         "number_document": "Số 364/QĐ-BV ngày 21/9/2022",
         "decision_agency": "Bệnh viện 331",
         "date_approval": "09:36 2022-09-21",
+        "bidder_name": "CÔNG TY TNHH ĐẦU TƯ VÀ PHÁT TRIỂN DỊCH VỤ ĐỨC ANH",
+        "plan_code": "PL2500088003",
+        "time_todo": "",
         "project_name": "",
         "hanghoa": [
             {
@@ -125,6 +129,7 @@ $request = [
 * `investor`: Chủ đầu tư
 * `cat`: Hình thức dự thầu
 * `post_time`: Ngày đăng
+* `open_time`: Thời điểm mở thầu| Thời điểm đóng thầu
 * `bid_price`: Giá gói thầu
 * `price_estimate`: Giá dự toán
 * `finish_time`: Ngày phê duyệt
@@ -132,11 +137,14 @@ $request = [
 * `document_approval`: Hồ sơ
 * `is_domestic`: Trong nước/Quốc tế
 * `pt_lcnt`: Phương thức LCNT
-* `bidfieid`: Lĩnh vực
+* `bidfield`: Lĩnh vực
 * `report_filename`: Báo cáo đánh giá e-HSDT
 * `number_document`: Số quyết định phê duyệt
 * `decision_agency`: Cơ quan phê duyệt
 * `date_approval`: Ngày phê duyệt
+* `bidder_name`: Tên nhà thầu | Nhà thầu trúng thầu	
+* `plan_code`: Số KHLCNT
+* `time_todo`: Thời gian thực hiện
 * `project_name` : Tên dự án
 * `hanghoa`: Danh sách hàng hoá, bao gồm:
 1. goods_name: Tên hàng hoá
