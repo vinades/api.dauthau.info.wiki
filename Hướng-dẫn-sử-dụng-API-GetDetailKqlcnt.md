@@ -63,6 +63,7 @@ $request = [
         "plan_code": "PL2500088003",
         "time_todo": "",
         "project_name": "",
+        "update_time": "09:40 2025-09-21",
         "hanghoa": [
             {
                 "goods_name": "",
@@ -146,6 +147,7 @@ $request = [
 * `plan_code`: Số KHLCNT
 * `time_todo`: Thời gian thực hiện
 * `project_name` : Tên dự án
+* `update_time` : Thời gian cập nhật
 * `hanghoa`: Danh sách hàng hoá, bao gồm:
 1. goods_name: Tên hàng hoá
 2. sign_product: KÍ HIỆU NHÃN, MÁC CỦA SẢN PHẨM
