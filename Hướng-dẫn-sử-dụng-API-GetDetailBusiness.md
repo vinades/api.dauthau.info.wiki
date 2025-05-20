@@ -53,6 +53,7 @@ $request = [
         "ngay_phe_duyet": "",
         "rep_name": "TRẦN THỊ HUYỀN ",
         "rep_position": "Giám đốc",
+        "update_time": "09:40 2025-09-21",
         "industry_dkkd": [
             "Xây dựng nhà để ở",
             "Xây dựng nhà không để ở",
@@ -134,6 +135,7 @@ $request = [
 * `rep_position`: Chức vụ
 * `industry_dkkd`: Ngành nghề theo đkkd
 * `thong_tin_nganh_nghe`: Ngành nghề trên MSC
+* `update_time` : Thời gian cập nhật
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
