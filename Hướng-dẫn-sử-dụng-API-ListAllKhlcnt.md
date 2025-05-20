@@ -13,6 +13,8 @@ Lấy các thông tin danh sách KHLCNT
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListAllKhlcnt"|Required||
 |is_change|int| Đánh dấu lấy toàn bộ dữ liệu hay chỉ lấy những dữ liệu có sự thay đổi|Optional|0|
+|change_time_from|string|Thời điểm cập nhật từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
+|change_time_to|string| Thời điểm cập nhật đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 |page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 KHLCNT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
@@ -36,6 +38,8 @@ $request = [
     'action' => 'ListAllKhlcnt', // Tên API được list bên dưới
     'page' => 1, //Mặc định là 1
     'is_change' => 0, //Mặc định là 0
+    'change_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
+    'change_time_to' => '2021-04-23T15:25:28', //Mặc định là 23:59:59 Ngày hiện tại
     'public_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
     'public_time_to' => '2021-04-23T15:25:28' //Mặc định là 23:59:59 Ngày hiện tại
 ];
@@ -43,6 +47,8 @@ $request = [
 
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 KHLCNT) - Tối đa là 2000
 * `is_change`:  0: Lấy toàn bộ dữ liệu; 1: lấy các dữ liệu có sự thay đổi
+* `change_time_from`: Thời điểm cập nhật từ ... Chú ý: viết đúng theo dạng iso 8601
+* `change_time_to`: Thời điểm cập nhật đến ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_from`: Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_to`: Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601
 
