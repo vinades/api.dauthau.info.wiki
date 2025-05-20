@@ -13,6 +13,8 @@ Lấy danh sách TBMT
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "ListAllTbmt"|Required||
 |is_change|int| Đánh dấu lấy toàn bộ tbmt hay chỉ lấy những tbmt có sự thay đổi|Optional|0|
+|change_time_from|string|Thời điểm cập nhật từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
+|change_time_to|string| Thời điểm cập nhật đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 |page|string| Lấy dữ liệu của trang số mấy (Mỗi trang 20 TBMT) - Tối đa là 2000 |Optional|1|
 |public_time_from|string|Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
@@ -39,6 +41,8 @@ $request = [
     'language' => 'vi' // Bắt buộc nếu API của module trên site đa ngôn ngữ
     'page' => 1, //Mặc định là 1
     'is_change' => 0, //Mặc định là 0
+    'change_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
+    'change_time_to' => '2021-04-23T15:25:28', //Mặc định là 23:59:59 Ngày hiện tại
     'public_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
     'public_time_to' => '2021-04-23T15:25:28', //Mặc định là 23:59:59 Ngày hiện tại
     'close_time_from' => '2021-03-31T09:32:00', // Mặc định là 00:00:00 Ngày hiện tại
@@ -47,6 +51,8 @@ $request = [
 ```
 * `page`: Lấy dữ liệu của trang số mấy (Mỗi trang 20 TBMT) - Tối đa là 2000
 * `is_change`:  0: Lấy toàn bộ dữ liệu; 1: lấy các dữ liệu có sự thay đổi
+* `change_time_from`: Thời điểm cập nhật từ ... Chú ý: viết đúng theo dạng iso 8601
+* `change_time_to`: Thời điểm cập nhật đến ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_from`: Ngày đăng tải từ ... Chú ý: viết đúng theo dạng iso 8601
 * `public_time_to`: Ngày đăng tải đến ... Chú ý: viết đúng theo dạng iso 8601
 * `close_time_from`: Ngày đóng thầu từ ... Chú ý: viết đúng theo dạng iso 8601
