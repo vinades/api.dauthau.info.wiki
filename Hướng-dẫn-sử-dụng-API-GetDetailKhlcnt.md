@@ -52,6 +52,7 @@ $request = [
         "approval_org": "Ủy ban MTTQ Việt Nam tỉnh Thái Bình",
         "approval_date": "2023-05-12T23:59:59",
         "no_approval": "Số 608/QĐ-MTTQ-BTT",
+        "update_time": "09:40 2025-09-21",
         "arr_contract": [
             {
                 "code": "BP2300272883",
@@ -151,6 +152,7 @@ $request = [
 * `document_approval`: Hồ sơ
 * `approval_date`: Ngày phê duyệt
 * `no_approval`: Số QĐ phê duyệt
+* `update_time` : Thời gian cập nhật
 * `arr_contract`: Danh sách gói thầu, bao gồm:
 1. code: Số TBMT/TBMST
 2. time_todo: Thời gian thực hiện
