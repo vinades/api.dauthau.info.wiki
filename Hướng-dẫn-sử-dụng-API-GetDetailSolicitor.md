@@ -62,6 +62,7 @@ $request = [
         "rep_name": "Nguyễn Hoàng Hải",
         "rep_position": null,
         "aproval_time": "2022-05-13T00:00:00",
+        "update_time": "09:40 2025-09-21",
         "status": "Đang hoạt động"
     },
     "is_pay": 1
@@ -93,6 +94,7 @@ $request = [
 * `rep_name`: Người đại diện
 * `rep_position`: Chức vụ
 * `aproval_time`: Thời gian phê duyệt
+* `update_time` : Thời gian cập nhật
 * `status`: Trạng thái
 
 
