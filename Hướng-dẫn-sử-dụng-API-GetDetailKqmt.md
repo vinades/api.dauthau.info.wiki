@@ -63,6 +63,7 @@ $request = [
         "hinh_thuc_nhan_hs": "Đấu thầu qua mạng",
         "title_khlcnt": "",
         "dia_diem_mo_thau": "Website: http://muasamcong.mpi.gov.vn",
+        "update_time": "09:40 2025-09-21",
         "business": {
             "3": {
                 "id": 3,
@@ -177,6 +178,7 @@ $request = [
 * `bid_estimate_price`: Dự toán gói thầu
 * `title_khlcnt`: Tên kế hoạch LCNT
 * `gia_goi_thau_format`: giá gói thầu format
+* `update_time` : Thời gian cập nhật
 * `business`: Mảng chứa danh sách nhà thầu tham dự
 1. id: Số thứ tự
 2. ten_nha_thau: Tên nhà thầu
