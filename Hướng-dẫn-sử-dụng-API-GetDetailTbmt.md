@@ -78,10 +78,11 @@ $request = [
         "hang_muc_xay_lap": "",
         "thiet_bi_thi_cong": "",
         "dieu_kien_hop_dong": "",
+        "update_time": "09:40 2025-09-21",
         "reason_cancel": "Lý do hủy thầu",
         "cancel_no": "Số quyết định",
         "cancel_date_no": "Ngày phê duyệt quyết định",
-        "cancel_date": "Thời điểm huỷ thầu	",
+        "cancel_date": "Thời điểm huỷ thầu",
         "list_delay": [
             {
                 "time_renew": "Thời điểm gia hạn",
@@ -152,6 +153,7 @@ $request = [
 * `hang_muc_xay_lap`: Hạng mục xây lắp
 * `thiet_bi_thi_cong`: Thiết bị thi công
 * `dieu_kien_hop_dong`: Điều kiện hợp đồng
+* `update_time` : Thời gian cập nhật
 * `reason_cancel`: Lý do hủy thầu
 * `cancel_no`: Số quyết định
 * `cancel_date_no`: Ngày phê duyệt quyết định	
