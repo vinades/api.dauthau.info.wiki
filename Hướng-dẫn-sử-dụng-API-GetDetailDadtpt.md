@@ -58,6 +58,7 @@ $request = [
         "decision_agency": "UBND huyện Tân Kỳ",
         "location": "",
         "total_investment_text": "Bảy tỷ tám trăm ba mươi lăm triệu bảy trăm bốn mươi chín nghìn đồng chẵn",
+        "update_time": "09:40 2025-09-21",
         "other_plans": {
             "1": {
                 "code": "PL2300086224",
@@ -92,6 +93,7 @@ $request = [
 * `decision_agency`: Cơ quan ban hành quyết định
 * `location`: Địa điểm
 * `total_investment_text`: Tổng mức đầu tư (bằng chữ)
+* `update_time` : Thời gian cập nhật
 * `other_plans`: Danh sách khlcnt, bao gồm:
 1. code: Số KHLCNT
 2. title: Tên KHLCNT
