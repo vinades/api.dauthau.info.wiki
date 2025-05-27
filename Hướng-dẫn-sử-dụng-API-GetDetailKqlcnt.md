@@ -147,7 +147,7 @@ $request = [
 * `plan_code`: Số KHLCNT
 * `time_todo`: Thời gian thực hiện
 * `project_name` : Tên dự án
-* `update_time` : Thời gian cập nhật
+* `update_time`: Thời gian cập nhật
 * `hanghoa`: Danh sách hàng hoá, bao gồm:
 1. goods_name: Tên hàng hoá
 2. sign_product: KÍ HIỆU NHÃN, MÁC CỦA SẢN PHẨM
@@ -179,7 +179,6 @@ $request = [
 12. cperiod_unit: đơn vị thời gian thực hiện hợp đồng	
 13. bidwinningprice: giá trúng thầu MSC mới	
 14. win_price_number: giá trúng thầu 
-15. tender_price: giá dự thầu 
 
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
