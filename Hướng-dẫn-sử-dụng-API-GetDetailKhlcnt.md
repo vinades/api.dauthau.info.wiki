@@ -12,24 +12,42 @@ Lấy các thông tin chi tiết của Khlcnt
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "GetDetailKhlcnt"|Required||
-|id|int|ID của KHLCNT bên DauThau.info|Required||
+|id|int|ID của KHLCNT bên DauThau.info|Optional*||
+|code|string|Mã KHLCNT|Optional*||
+
+**(*) Lưu ý:** Cần truyền ít nhất một trong hai tham số `id` hoặc `code`
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
 2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
 
-Ví dụ viết bằng PHP:
-```
+#### Ví dụ sử dụng:
+
+**Cách 1: Truy vấn theo ID**
+```php
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
-    'hashsecret' => '...', // 
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
     'action' => 'GetDetailKhlcnt', // Tên API được list bên dưới
-    'id' => 1, //ID của KHLCNT bên DauThau.info
+    'id' => 1, // ID của KHLCNT bên DauThau.info
 ];
 ```
 
+**Cách 2: Truy vấn theo mã KHLCNT**
+```php
+$request = [
+    'apikey' => '...', // Khóa được cung cấp
+    'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
+    'action' => 'GetDetailKhlcnt', // Tên API được list bên dưới
+    'code' => 'PL2300094690-00', // Mã KHLCNT
+];
+```
+
+#### Mô tả tham số:
 * `id`: ID của KHLCNT bên DauThau.info
+* `code`: Mã KHLCNT (Mã kế hoạch lựa chọn nhà thầu)
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
@@ -171,7 +189,14 @@ $request = [
 15. price_words: Giá gói thầu (bằng chữ)
 16. est_price_format: Dự toán gói thầu được duyệt sau khi phê duyệt KHLCNT
 17. est_price_words: Dự toán gói thầu được duyệt sau khi phê duyệt KHLCNT (bằng chữ)
+
+#### Lưu ý về tham số truy vấn:
+- Có thể truy vấn theo `id` (ID số) hoặc `code` (mã chuỗi)
+- Cần truyền ít nhất một trong hai tham số này
+- Nếu truyền cả hai, hệ thống sẽ ưu tiên sử dụng `code`
+
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
-* `1003`: No data input - Không có ID KHLCNT
+* `1003`: No data input!!! - Không có tham số `id` hoặc `code`
+* `1008`: Invalid code format - Định dạng `code` không hợp lệ
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định

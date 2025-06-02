@@ -10,14 +10,19 @@ Lấy các thông tin chi tiết của TBMT
 |hashsecret|string|Mã bí mật đã được băm|Required||
 |language|varchar(02)|Ngôn ngữ trả về (Chấp nhận giá trị 'vi' hoặc 'en')|Required||
 |action|string| "GetDetailTbmt"|Required||
-|id|int|ID của TBMT bên DauThau.info|Required||
+|id|int|ID của TBMT bên DauThau.info|Optional*||
+|so_tbmt|string|Số TBMT|Optional*||
+
+**(*) Lưu ý:** Cần truyền ít nhất một trong hai tham số `id` hoặc `so_tbmt`
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
 2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
 
-Ví dụ viết bằng PHP:
-```
+#### Ví dụ sử dụng:
+
+**Cách 1: Truy vấn theo ID**
+```php
 $request = [
     'apikey' => '...', // Khóa được cung cấp
     'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
@@ -27,7 +32,20 @@ $request = [
 ];
 ```
 
+**Cách 2: Truy vấn theo số TBMT**
+```php
+$request = [
+    'apikey' => '...', // Khóa được cung cấp
+    'timestamp' => '...', // Thời gian resquest sai lệch với giờ máy chủ không quá 5 giây
+    'hashsecret' => '...', // Mã bí mật mỗi lần resquest = password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT);
+    'action' => 'GetDetailTbmt', // Tên API được list bên dưới
+    'so_tbmt' => 'IB2200000492-02', // Số TBMT
+];
+```
+
+#### Mô tả tham số:
 * `id`: ID của TBMT bên DauThau.info
+* `so_tbmt`: Số TBMT (Mã thông báo mời thầu)
 
 ### Dữ liệu trả về nếu API truy cập thành công
 
@@ -185,7 +203,13 @@ $request = [
    - Trường này chỉ xuất hiện trong kết quả trả về khi TBMT có dữ liệu làm rõ HSMT
    - Nếu TBMT không có dữ liệu làm rõ HSMT: trường này sẽ không tồn tại trong kết quả trả về
 
+3. **Tham số truy vấn**:
+   - Có thể truy vấn theo `id` (ID số) hoặc `so_tbmt` (mã chuỗi)
+   - Cần truyền ít nhất một trong hai tham số này
+   - Nếu truyền cả hai, hệ thống sẽ ưu tiên sử dụng `so_tbmt`
+
 #### Các mã lỗi
 * `1002`: No data!!! - Không có dữ liệu trả về
-* `1003`: No data input - Không có ID TBMT
+* `1003`: No data input!!! - Không có tham số `id` hoặc `so_tbmt`
+* `1008`: Invalid code format - Định dạng `so_tbmt` không hợp lệ
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
