@@ -123,7 +123,23 @@ $request = [
         ],
         "total_lots": "Tổng số lượng phân lô",
         "thoi_han_dam_bao": "Thời hạn hiệu lực của bảo đảm dự thầu",
-        "link_dtinfo": "Link chi tiết TBMT trên DauThau.info"
+        "link_dtinfo": "Link chi tiết TBMT trên DauThau.info",
+        "hanghoa": {
+            "name_table": { 
+                "weight": {
+                    "name": "Tên hàng hóa",
+                    "code": "Ký mã hiệu",
+                    "weight": "Số thứ tự",
+                    "mass": "Khối lượng",
+                    "unit": "Đơn vị tính",
+                    "description": "Mô tả",
+                    "place": "Địa điểm thực hiện",
+                    "fromdate": "Ngày giao hàng sớm nhất",
+                    "todate": "Ngày giao hàng muộn nhất",
+                    "name_table": "Tên bảng hàng hóa",
+                    "id_goi_thau": "ID gói thầu"
+                }
+            }
     }
 }
 
@@ -192,8 +208,19 @@ $request = [
   * `sign_res_date`: Thời gian trả lời làm rõ
 * `total_lots`: Tổng số lượng phân lô
 * `thoi_han_dam_bao`: Thời hạn hiệu lực của bảo đảm dự thầu
+* `hanghoa`: Danh sách hàng hóa của TBMT
+  * `name`: Tên hàng hóa
+  * `code`: Ký mã hiệu
+  * `weight`: Số thứ tự
+  * `mass`: Khối lượng
+  * `unit`: Đơn vị tính
+  * `description`: Mô tả
+  * `place`: Địa điểm thực hiện
+  * `fromdate`: Ngày giao hàng sớm nhất
+  * `todate`: Ngày giao hàng muộn nhất
+  * `name_table`: Tên bảng hàng hóa
+  * `id_goi_thau`: ID gói thầu
 * `link_dtinfo`: Link chi tiết TBMT trên DauThau.info
-
 #### Lưu ý về một số trường đặc biệt:
 
 1. **list_delay**: 
