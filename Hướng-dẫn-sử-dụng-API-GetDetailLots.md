@@ -45,6 +45,7 @@ $request = [
   "content": [
     {
       "id": "1",
+      "lotno": "Mã phân lô",
       "lotname": "Tên phân lô",
       "lotestimate_price": "Giá dự toán của lô",
       "lotprice": "Giá gói thầu của lô",
@@ -59,6 +60,7 @@ $request = [
 #### content (mảng dữ liệu cần quan tâm)
 
 * `id`: ID của phân lô
+* `lotno`: Mã phân lô
 * `lotname`: Tên phân lô
 * `lotestimate_price`: Giá dự toán của lô
 * `lotprice`: Giá gói thầu của lô
