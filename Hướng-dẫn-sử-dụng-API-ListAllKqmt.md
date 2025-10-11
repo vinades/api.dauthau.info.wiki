@@ -56,107 +56,61 @@ $request = [
 
 ```json
 {
-    "status": "success",
-    "code": "0000",
-    "message": "",
-    "total_pages": 1,
-    "page_size": 20,
-    "current_page": 1,
-    "total_elements": 10,
-    "content": [
-        {
-            "id": 10,
-            "name": "Gói thầu số 01: Mua sắm thuốc Generic",
-            "notify_no": "IB2300199462-00",
-            "bid_solicitor": "Bệnh viện Trung ương Quân đội 108",
-            "public_time": "2023-09-07T15:00:00",
-            "trang_thai": "Hoàn thành mở HSKT",
-            "so_luong_nha_thau": 179
-        },
-        {
-            "id": 2,
-            "name": "Gói thầu số 09: Bảo hiểm công trình",
-            "notify_no": "IB2300203764-02",
-            "bid_solicitor": "Ban Quản lý dự án đầu tư xây dựng thành phố Phủ Lý",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 3
-        },
-        {
-            "id": 1,
-            "name": "Gói thầu 05/2023/ĐTXD/GT-02: Thi công xây lắp",
-            "notify_no": "IB2300205454-02",
-            "bid_solicitor": "CÔNG TY ĐIỆN LỰC THẠCH THẤT",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở HSKT",
-            "so_luong_nha_thau": 2
-        },
-        {
-            "id": 9,
-            "name": "Gói thầu số 04: Thi công xây dựng",
-            "notify_no": "IB2300211361-00",
-            "bid_solicitor": "Ban Quản lý dự án đầu tư xây dựng huyện Lục Ngạn",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 2
-        },
-        {
-            "id": 7,
-            "name": "Gói thầu: May đồng phục cho cán bộ Bệnh viện 09 năm 2023",
-            "notify_no": "IB2300211894-00",
-            "bid_solicitor": "Bệnh viện 09",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 3
-        },
-        {
-            "id": 8,
-            "name": "Phần xây dựng",
-            "notify_no": "IB2300212391-00",
-            "bid_solicitor": "Ủy ban nhân dân xã Phương Trung",
-            "public_time": "2023-09-07T15:00:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 1
-        },
-        {
-            "id": 6,
-            "name": "Gói số 03: Mua sắm thiết bị",
-            "notify_no": "IB2300213476-00",
-            "bid_solicitor": "PHÒNG VĂN HÓA VÀ THÔNG TIN",
-            "public_time": "2023-09-07T15:00:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 1
-        },
-        {
-            "id": 3,
-            "name": "Trang bị thiết bị ghi âm, ghi hình phục vụ công tác điều tra tại Hạt Kiểm lâm huyện An Lão và Tây Sơn",
-            "notify_no": "IB2300213665-00",
-            "bid_solicitor": "Chi cục Kiểm lâm tỉnh Bình Định",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 2
-        },
-        {
-            "id": 5,
-            "name": "Thực hiện Chương trình Kỹ Năng sống (hoạt động giáo dục STEAM) cho học sinh trường Tiểu học Thái Văn Lung từ 05/09/2023 - 31/05/2025",
-            "notify_no": "IB2300213710-00",
-            "bid_solicitor": "TRƯỜNG TIỂU HỌC THÁI VĂN LUNG",
-            "public_time": "2023-09-07T10:00:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 1
-        },
-        {
-            "id": 4,
-            "name": "Thuê đơn vị cung cấp dịch vụ: Lắp đặt 80 gian hàng tiêu chuẩn 3m x 3m (bao gồm bàn, ghế, khăn trải bàn, ổ điện kèm 2m dây điện) và 4 bộ dù 1 trụ đường kính 20m để 
-tổ chức triển lãm Ngày hội khởi nghiệp đổi mới sáng tạo thành phố Đà Nẵng - SURF 2023.",
-            "notify_no": "IB2300213735-00",
-            "bid_solicitor": "Trung tâm Hỗ trợ khởi nghiệp đổi mới sáng tạo Đà Nẵng",
-            "public_time": "2023-09-07T15:30:00",
-            "trang_thai": "Hoàn thành mở thầu",
-            "so_luong_nha_thau": 2
-        }
-    ],
-    "is_pay": true
+  "status": "success",
+  "code": "0000",
+  "message": "",
+  "total_pages": 12,
+  "page_size": 20,
+  "is_change": 0,
+  "current_page": 1,
+  "total_elements": 237,
+  "content": [
+    {
+      "id": 176,
+      "name": "Thuê, triển khai và vận hành giải pháp Digital Marketing",
+      "notify_no": "IB2500339661-00",
+      "bid_solicitor": "",
+      "bid_investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM",
+      "public_time": "2025-10-08T09:00:00",
+      "trang_thai": "Hoàn thành mở thầu",
+      "so_luong_nha_thau": 2,
+      "update_time": ""
+    },
+    {
+      "id": 78,
+      "name": "Gói thầu số 3: Mua sắm thiết bị bay không người lái (UAV)",
+      "notify_no": "IB2500339826-00",
+      "bid_solicitor": "",
+      "bid_investor": "CÔNG TY CÔNG NGHỆ THÔNG TIN ĐIỆN LỰC MIỀN BẮC - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN BẮC",
+      "public_time": "2025-10-07T09:00:00",
+      "trang_thai": "Hoàn thành mở thầu",
+      "so_luong_nha_thau": 2,
+      "update_time": ""
+    },
+    {
+      "id": 150,
+      "name": "Gói thầu số 11: Cung cấp và, vận chuyển dây dẫn và dây chống sét (đoạn 4 mạch)",
+      "notify_no": "IB2500341850-00",
+      "bid_solicitor": "",
+      "bid_investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
+      "public_time": "2025-10-08T13:00:00",
+      "trang_thai": "Hoàn thành mở thầu",
+      "so_luong_nha_thau": 5,
+      "update_time": ""
+    },
+    {
+      "id": 233,
+      "name": "Cung cấp dịch vụ thu gom, vận chuyển và xử lý chất thải y tế nguy hại tại Bệnh viện Nhi Trung ương năm 2025 -2028 (36 tháng)",
+      "notify_no": "IB2500346402-00",
+      "bid_solicitor": "",
+      "bid_investor": "BỆNH VIỆN NHI TRUNG ƯƠNG",
+      "public_time": "2025-10-08T09:00:00",
+      "trang_thai": "Hoàn thành mở thầu",
+      "so_luong_nha_thau": 3,
+      "update_time": ""
+    }
+  ],
+  "is_pay": true
 }
 
 ```
@@ -173,9 +127,11 @@ tổ chức triển lãm Ngày hội khởi nghiệp đổi mới sáng tạo th
 * `name`: Tên gói thầu
 * `notify_no`: Số TBMT
 * `bid_solicitor`: Tên bên mời thầu
+* `bid_investor`: Tên chủ đầu tư
 * `public_time`: Thời điểm công bố
 * `trang_thai`: Trạng thái mở thầu
 * `so_luong_nha_thau`: Số lượng nhà thầu
+* `update_time`: Thời gian cập nhật KQMT gần nhất
 
 #### Các mã lỗi
 * `1001`: Maximum number of pages is 2000 - Giá trị page truyền vào tối đa là 2000
