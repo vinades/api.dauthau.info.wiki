@@ -41,3 +41,4 @@ Chi tiết [tại đây](https://github.com/vinades/api.dauthau.info/wiki/M%C3%A
 |18|[ListAllBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListAllBusiness)|Lấy các thông tin danh sách Nhà thầu|20/09/2023|
 |19|[GetDetailBusiness](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetDetailBusiness)|Lấy các thông tin chi tiết của Nhà thầu|20/09/2023|
 |20|[GetRelatedInfoByTbmt](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-GetRelatedInfoByTbmt)|Lấy các ID thông tin liên quan đến gói thầu theo Số TBMT|02/06/2025|
+|21|[ListPlanSubdivision](https://github.com/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListPlanSubdivision)|Lấy danh sách phần lô của các gói thầu theo KHLCNT|21/11/2025|
