@@ -1,6 +1,6 @@
 ### Tác dụng
 
-Lấy thông tin chi tiết các phân lô của các gói thầu theo KHLCNT
+Lấy thông tin chi tiết các phần/lô của các gói thầu theo KHLCNT
 
 #### Tham số có thể truyền vào:
 |Parameter|Type|Description|Required|Default|
@@ -45,8 +45,8 @@ $request = [
   "content": [
     {
       "id": "1",
-      "lotno": "Mã phân lô",
-      "lotname": "Tên phân lô",
+      "lotno": "Mã phần/lô",
+      "lotname": "Tên phần/lô",
       "lotestimateprice": "Giá dự toán ước tính từng lô",
       "lotprice": "Giá ước tính từng lô",
       "bidno": "Mã gói thầu",
@@ -73,9 +73,9 @@ $request = [
 
 #### content (mảng dữ liệu cần quan tâm)
 
-* `id`: ID của phân lô
-* `lotno`: Mã phân lô
-* `lotname`: Tên phân lô
+* `id`: ID của phần/lô
+* `lotno`: Mã phần/lô
+* `lotname`: Tên phần/lô
 * `lotestimateprice`: Giá dự toán ước tính từng lô
 * `lotprice`: Giá ước tính từng lô
 * `bidno`: Mã gói thầu
