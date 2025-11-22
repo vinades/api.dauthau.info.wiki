@@ -89,7 +89,8 @@ $request = [
                 "is_internet": "Trực tiếp",
                 "price_words": "Hai triệu hai trăm  nghìn",
                 "est_price_format": null,
-                "est_price_words": null
+                "est_price_words": null,
+                "num_subdivision": 0
             },
             {
                 "code": "BP2300272875",
@@ -108,7 +109,8 @@ $request = [
                 "is_internet": "Trực tiếp",
                 "price_words": "Hai triệu hai trăm  nghìn",
                 "est_price_format": null,
-                "est_price_words": null
+                "est_price_words": null,
+                "num_subdivision": 0
             },
             {
                 "code": "BP2300272884",
@@ -127,7 +129,8 @@ $request = [
                 "is_internet": "Trực tiếp",
                 "price_words": "Bảy triệu hai trăm bốn mươi hai nghìn bốn trăm năm mươi bảy",
                 "est_price_format": null,
-                "est_price_words": null
+                "est_price_words": null,
+                "num_subdivision": 0
             },
             {
                 "code": "BP2300272892",
@@ -146,7 +149,8 @@ $request = [
                 "is_internet": "Qua mạng",
                 "price_words": "Hai trăm hai mươi triệu bốn trăm bảy mươi nghìn năm trăm hai mươi bốn",
                 "est_price_format": null,
-                "est_price_words": null
+                "est_price_words": null,
+                "num_subdivision": 0
             }
         ]
     },
@@ -189,6 +193,7 @@ $request = [
 15. price_words: Giá gói thầu (bằng chữ)
 16. est_price_format: Dự toán gói thầu được duyệt sau khi phê duyệt KHLCNT
 17. est_price_words: Dự toán gói thầu được duyệt sau khi phê duyệt KHLCNT (bằng chữ)
+18. num_subdivision: Số lượng phần/lô
 
 #### Lưu ý về tham số truy vấn:
 - Có thể truy vấn theo `id` (ID số) hoặc `code` (mã chuỗi)
