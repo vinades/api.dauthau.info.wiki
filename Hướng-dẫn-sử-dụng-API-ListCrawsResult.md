@@ -18,6 +18,10 @@ Lấy danh sách KQLCNT mới bóc về
 |action|string| "ListCrawsResult"|Required||
 |last_id|int|ID cuối cùng mã đã lấy, Chỉ hiển thị 20 cái theo id_craws nhỏ nhất|Required||
 
+**(*) Lưu ý:** 
+  - Các tham số (Required) bắt buộc phải có để nhận được kết quả
+  - Bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp
+
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
 2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
