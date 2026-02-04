@@ -1,6 +1,6 @@
 ## Lưu ý: Bài viết hướng dẫn sử dụng phương thức xác thực MD5.
 
-* **Bước 1**: Truy cập [https://identity.getpostman.com/login](https://identity.getpostman.com/login) để đăng ký tài khoản.
+* **Bước 1**: Truy cập [https://identity.getpostman.com/signup](https://identity.getpostman.com/signup) để đăng ký tài khoản.
 
 * **Bước 2**: Sau khi đăng nhập, bấm vào **Create New** tại ô **Start with something new**
 
@@ -14,6 +14,7 @@
 
      - Tại ô đầu tiên: Chuyển GET -> POST và nhập đường dẫn https://api.dauthau.asia/api.php vào ô bên cạnh
      - Tại ô thứ hai: Chọn tab Pre-request Script và nhập đoạn code sau
+     *Lưu ý : bắt buộc phải có dấu "_" (gạch dưới/underscore) nằm sau apisecret*
      
 ```
 const moment = require('moment');
@@ -42,4 +43,3 @@ pm.globals.set("hashsecret", hashsecret)
 * **Bước 6**: Sau khi thiết lập thành công, click vào nút **Send** để tiến hành chạy thử. Xem kết quả tại ô bên dưới. Kết quả như bên dưới là đã gọi thành công.
 
 ![image](https://user-images.githubusercontent.com/65168430/220869551-0c442c53-619e-41e2-affc-f2d26c33da87.png)
-
