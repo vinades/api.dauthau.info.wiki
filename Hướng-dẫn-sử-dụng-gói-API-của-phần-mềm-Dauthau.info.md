@@ -3,7 +3,7 @@ Sau khi đọc tài liệu này, bạn có khả năng:
 1. Truy cập vào hệ thống.
 1. Cập nhật, theo dõi các role api mà mình đăng ký
 
-Đường dẫn chính thức: [https://api.dauthau.asia/login/](https://api.dauthau.asia/login/)
+Đường dẫn chính thức: [https://api.dauthau.asia/](https://api.dauthau.asia/)
 
 ![image](https://user-images.githubusercontent.com/65168430/220839953-fa9aa495-b6f9-4fd3-a81d-cd2c240742fb.png)
  
@@ -65,4 +65,3 @@ Quý khách có thể tham khảo 2 cách sau:
 |6|[ListCrawsResult](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListCrawsResult)|Lấy danh sách KQLCNT mới bóc về|23/02/2023|
 |7|[ListKQLCNT](/vinades/api.dauthau.info/wiki//Hướng-dẫn-sử-dụng-API-ListKQLCNT)|Lấy các thông tin về KQLCNT của doanh nghiệp có MST nhập vào trúng thầu|23/02/2023|
 |8|[ListResultGoods](/vinades/api.dauthau.info/wiki/Hướng-dẫn-sử-dụng-API-ListResultGoods)|Lấy dữ liệu hàng hoá của Kết quả lựa chọn nhà thầu|23/02/2023|
-
