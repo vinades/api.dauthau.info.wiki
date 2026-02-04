@@ -19,6 +19,10 @@ Lấy các thông tin danh sách Nhà thầu
 |public_time_from|string|Thời điểm công bố từ ... Chú ý: viết đúng theo dạng iso 8601 |Required|00:00:00 Ngày hiện tại|
 |public_time_to|string| Thời điểm công bố đến ... Chú ý: viết đúng theo dạng iso 8601|Required|23:59:59 ngày hiện tại|
 
+**(*) Lưu ý:** 
+  - Các tham số (Required) bắt buộc phải có để nhận được kết quả
+  - Bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp
+
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
 2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
