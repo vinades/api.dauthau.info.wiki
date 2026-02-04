@@ -4,6 +4,7 @@
 Bước 1: Tạo file đặt tên là testapi.py
 
 Bước 2: Trong file testapi.py, điền nội dung mã code như sau (phương thức xác thực để lấy key là md5_verify trên hệ thống DauThau.info):
+*Lưu ý : bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp*
 
 ```py
 import requests
