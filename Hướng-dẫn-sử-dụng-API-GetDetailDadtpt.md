@@ -15,7 +15,11 @@ Lấy các thông tin chi tiết của Dự án
 |id|int|ID của Dự án bên DauThau.info|Optional*||
 |code|string|Mã dự án|Optional*||
 
-**(*) Lưu ý:** Cần truyền ít nhất một trong hai tham số `id` hoặc `code`
+**(*) Lưu ý:** 
+  - Cần truyền ít nhất một trong hai tham số `id` hoặc `code`
+  - Các tham số (Required) bắt buộc phải có để nhận được kết quả
+  - Mã dự án có dạng PRxxxxxxxxxx-YY (hoặc xxxxxxxxxx-YY) trong đó YY là số phiên bản
+  - Bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp
 
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
