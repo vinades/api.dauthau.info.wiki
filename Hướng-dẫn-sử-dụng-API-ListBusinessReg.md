@@ -14,6 +14,10 @@ Kiểm tra xem MST doanh nghiệp có trên hệ thống dauthau.info chưa
 |action|string| "ListBusinessReg"|Required||
 |mst|string|Chuỗi các MST của 1 hoặc nhiều doanh nghiệp, cách nhau bởi dấu phẩy, không quá 100 MST|Required||
 
+**(*) Lưu ý:** 
+  - Các tham số (Required) bắt buộc phải có để nhận được kết quả
+  - Bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp
+
 - hashsecret: Mã bí mật mỗi lần resquest, thường có 2 cách băm:
 1. password_hash($apisecret . '_' . $timestamp, PASSWORD_DEFAULT) với phương thức xác thực là password_verify
 2. md5($apisecret . '_' . $timestamp) với phương thức xác thực là md5_verify
@@ -58,6 +62,3 @@ $request = [
 * `1003`: No data input - Không có dữ liệu đầu vào
 * `1007`: Max length data 100: Quá 100 MST tại dữ liệu đầu vào
 * `1009`: Error, Contact Admin - Lỗi hệ thống chưa xác định
-
-
-
