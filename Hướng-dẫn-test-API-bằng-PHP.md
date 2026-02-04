@@ -3,6 +3,7 @@
 Bước 1: Tạo file đặt tên là test.php trong thư mục \xampp\htdocs\
 
 Bước 2: Trong file test.php, điền nội dung mã code như sau:
+*Lưu ý : bắt buộc phải có dấu "_" (gạch dưới/underscore) giữa $apisecret và $timestamp*
 
 ```php
 <?php
