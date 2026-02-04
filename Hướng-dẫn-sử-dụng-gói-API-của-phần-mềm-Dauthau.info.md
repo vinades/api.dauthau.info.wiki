@@ -52,6 +52,7 @@ Như vậy, quý khách hàng đã nắm được cách sử dụng các tính n
 Quý khách có thể tham khảo 2 cách sau:
 * [Hướng dẫn test API với Postman](/vinades/api.dauthau.info/wiki/Hướng-dẫn-test-API-với-Postman) 
 * [Hướng dẫn test API bằng PHP](/vinades/api.dauthau.info/wiki/Hướng-dẫn-test-API-bằng-PHP)
+* [Hướng dẫn test API bằng Python](/vinades/api.dauthau.info/wiki/Hướng-dẫn-test-API-bằng-Python)
 > _Lưu ý: Nếu dùng PHP thì nên sử dụng phương thức xác thực password_verify, còn lại nên dùng md5_verify._
 
 # Danh sách các API của gói API-PRO
