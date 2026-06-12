@@ -13,7 +13,7 @@ Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com
 ## Có một số lưu ý khi gọi API
 1. Số request: 60 request/phút và tự động chặn 1 phút
 2. Cần request API từ 1 IP cố định
-3. sử dụng Agent Chrome hoặc ```agent = 'NukeViet Remote API Lib'```
+3. Sử dụng Agent Chrome hoặc ```agent = 'NukeViet Remote API Lib'```
 
 ## Một số mã lỗi được quy định khi gọi API
 
