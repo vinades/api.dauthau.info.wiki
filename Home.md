@@ -14,6 +14,7 @@ Xem hướng dẫn chi tiết cách sử dụng [tại đây](https://github.com
 1. Số request: 60 request/phút và tự động chặn 1 phút
 2. Cần request API từ 1 IP cố định
 3. Sử dụng Agent Chrome hoặc ```agent = 'NukeViet Remote API Lib'```
+4. Nếu truy vấn của bạn đứng sau một Proxy, vui lòng thiết lập proxy không gửi đi xác header `X-Forwarded-Host`, `X-Forwarded-Server`. Một truy vấn chứa các header đó với giá trị không nằm trong danh sách được phép, hệ thống của chúng tôi sẽ xem nó là không an toàn và từ chối truy cập
 
 ## Một số mã lỗi được quy định khi gọi API
 
