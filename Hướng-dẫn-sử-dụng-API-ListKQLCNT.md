@@ -57,6 +57,7 @@ $request = [
         "131938": {
             "id": 131938,
             "bid_code": "20170101853",
+"code": "20170101853-00",
             "investor": "Tạp chí Giáo dục",
             "title": "Mua phần mềm website của Tạp chí Giáo dục (Đăng tải trên báo đấu thầu số 03 ngày 05/01/2017)",
             "bid_price_number": 25000000,
@@ -83,6 +84,7 @@ $request = [
         "559001": {
             "id": 559001,
             "bid_code": "20200955145",
+"code": "20200955145-00",
             "investor": "Trường Đại học Khoa học Xã hội và Nhân văn",
             "title": "Xây dựng hệ thống Website của Trường Đại học Khoa học Xã hội và Nhân văn",
             "bid_price_number": 33200000,
@@ -108,7 +110,7 @@ $request = [
         },
         "769140": {
             "id": 769140,
-            "bid_code": "20211070313",
+            "bid_code": "20211070313","code": "20211070313-01",
             "investor": "Viện kiểm sát nhân dân tỉnh Hà Nam",
             "title": "Nâng cấp trang tin điện tử Viện kiểm sát nhân dân tỉnh Hà Nam",
             "bid_price_number": 6000000,
